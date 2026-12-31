@@ -38,11 +38,11 @@ extra:
 
 我想，我可能还是希望能够有一个小团队，做着我们团队里每一个人都引以为傲的产品，并且能盈利，让大家过上想要的生活。我们为了产品发挥我们的聪明才智和努力，然后为每个里程碑而开心欢呼地庆祝，是我最想看到的画面。
 
-![图 1｜湖边枯草地上停着一台红框动力伞，旁边地上铺着橙黄色的伞翼，背景是湖水和青山](https://lutaonan.com/_astro/2026-summary-paramotor.NRC73V2q_ZGwlbQ.webp)
+![图 1｜湖边枯草地上停着一台红框动力伞，旁边地上铺着橙黄色的伞翼，背景是湖水和青山；原文图注：「在广西玩飞机」](https://lutaonan.com/_astro/2026-summary-paramotor.NRC73V2q_ZGwlbQ.webp)
 
 从广西回来后，我就收到了小宇宙寄过来的奖牌。**我们的播客《代码之外》在 2025 订阅数达到了一万**。
 
-![图 2｜小宇宙寄来的 2025 年奖牌与白色包装盒：奖牌上写着「订阅数突破 10000」「代码之外 Beyond Code」「2025」，包装盒印着「2025 FROM XIAOYUZHOU」](https://lutaonan.com/_astro/2026-summary-xiaoyuzhou.Ce65FUj5_ZLtdV5.webp)
+![图 2｜小宇宙寄来的 2025 年奖牌与白色包装盒：奖牌上写着「订阅数突破 10000」「代码之外 Beyond Code」「2025」，包装盒印着「2025 FROM XIAOYUZHOU」；原文图注：「小宇宙一万订阅奖牌」](https://lutaonan.com/_astro/2026-summary-xiaoyuzhou.Ce65FUj5_ZLtdV5.webp)
 
 这是我和 GeekPlux, 勾股共同努力的结果，我为此感到很开心。做一档和技术有关的节目想要有人听其实是很难的，即使我们已经不去谈技术本身。我们三个能汇集到一起，是很神奇的缘分。我们看问题的角度各异，但还是能很好地相交到一个点上。
 
@@ -54,7 +54,7 @@ extra:
 
 我们在那一个月录制了一期访谈节目。说实话我觉得我的表现差强人意，如果现在再录一次应该会有更好的内容。
 
-![图 3｜播客《代码之外》访谈封面：两人对坐手持麦克风，画面中央大字「双面 王自如」，右上角为《代码之外》播客标志](https://lutaonan.com/_astro/2026-summary-wangziru.jlqUWH7h_o1qxW.webp)
+![图 3｜播客《代码之外》访谈封面：两人对坐手持麦克风，画面中央大字「双面 王自如」，右上角为《代码之外》播客标志；原文图注：「王自如《代码之外》访谈」](https://lutaonan.com/_astro/2026-summary-wangziru.jlqUWH7h_o1qxW.webp)
 
 7 月底迎来了第二个意外和惊喜，就是我发布了 [nowdex.app](https://nowdex.app). 缘起于有一天晚上我在想，为什么现在这么多 AI 额度监控都只有电脑端，我自己因为 Agent 上云后，很多工作都是在外面用手机做的，我希望我可以在手机上也能看到我的额度。
 
@@ -64,7 +64,7 @@ extra:
 
 就这样上架了第一个版本，完全免费，没想到用户不少。做了付费功能后，**Nowdex 竟然从收入（虽然还是很少）和用户群都全面超越了我过去做的所有产品**。有次线下活动，还有一个用户给我看他的手机桌面小组件跟我说他是 Nowdex 用户。
 
-![图 4｜Nowdex 官网首页截图：标题「Your AI quotas on every screen you use.」，展示 Codex、Claude、Cursor 等 AI 额度，以及 iPhone、Mac 桌面小组件等界面，下方有「Download for Mac」「Free to start · No account needed」](https://lutaonan.com/_astro/2026-summary-nowdex.B7ugQhJV_IDebi.webp)
+![图 4｜Nowdex 官网首页截图：标题「Your AI quotas on every screen you use.」，展示 Codex、Claude、Cursor 等 AI 额度，以及 iPhone、Mac 桌面小组件等界面，下方有「Download for Mac」「Free to start · No account needed」；原文图注：「Nowdex」](https://lutaonan.com/_astro/2026-summary-nowdex.B7ugQhJV_IDebi.webp)
 
 我觉得 AI 对于我和我的用户来说都是好的。它让我可以非常及时地解决用户的反馈，让我可以专心为用户打磨使用体验而不是花时间在功能的实现上面。如果不是 AI, 我可能没办法为 Windows, Android 的用户群体也提供一样的产品。
 

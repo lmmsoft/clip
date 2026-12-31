@@ -19,9 +19,11 @@ extra:
 
 需要提示的是：文中关于模型能力与性能的说法（GPT-6.3 Astra 的表现、Persistent 模式可长时间运行、3 倍用量、OpenAI 团队「约 100 万行代码、1,500 个已合并 PR」、Claire Vo「12 小时删 25 万行」、Armin Ronacher「35 小时、约 1,200 美元 API 费用却无有价值产出」、Theo 的 T3 Code 遥测、Kagawa 的观察、Earendil SlopCodeBench、Davis7 同时跑数百个实例等）均为作者转述或引用的推文观点与个案，**未经验证**，多数无法独立复核；Agent37 的产品能力（模板、快照、fork、Neon 分支、cron、exec、网络白名单、计费等）和文中金额（如 $0.006/小时、$0.08/GB-月、示例夜 $78.60 的 token 估算等）来自 Agent37 文档/页面或作者示意，价格与功能可能变化；Claude Fable 5.2 与 Astra 的 token 费率对比也仅为推文说法。全文带有对 Agent37 与 GPT-6.3 Astra 的推荐/推广性质（含作者 Substack 与 Agent37 链接），迁移到自己的团队前需要重新测量成本、通过率与安全性。原文为英文，以下为全文中文翻译，覆盖原文全部章节与段落（含 8 条 OpenAI 团队提示词、12 条工厂提示词、第一晚清单与结语）；真实代码块保留原文，仅将代码注释译为中文，提示词/指令类文本译为中文；嵌入推文文字已译为中文并保留原链接，媒体未收录。
 
-**出处：** X（Twitter）长文（Article），作者 Movez（[@0xMovez](https://x.com/0xmovez)，简介：Content creator | AI researcher & agentic builder | CEO @beyond_xai），2026 年 12 月 17 日 14:13 UTC（香港时间 12 月 17 日 22:13）随推文发布。原文为英文，约 2.2 万英文字符，共 10 个一级章节（工厂工作原理、01–08 步骤、来自 OpenAI 团队的 8 条提示词、12 条工厂提示词、第一晚清单、结语），含封面与正文图 1–16（图内文字均为英文，多为作者制作的流程/架构图，以及 Agent37 官网、文档、文件浏览器、终端与 Slack 截图）、13 条嵌入推文；图片均引用原文托管地址。本文为全文中文翻译，覆盖全部章节与段落。
+**出处：** X（Twitter）长文（Article），作者 Movez（[@0xMovez](https://x.com/0xmovez)，简介：Content creator | AI researcher & agentic builder | CEO @beyond_xai），2026 年 12 月 17 日 14:13 UTC（香港时间 12 月 17 日 22:13）随推文发布。原文为英文，约 2.2 万英文字符，共 13 个一级章节（工厂工作原理、01–08 步骤共 8 节、来自 OpenAI 团队的 8 条提示词、12 条工厂提示词、第一晚清单、结语），含封面与正文图 1–16（图内文字均为英文，多为作者制作的流程/架构图，以及 Agent37 官网、文档、文件浏览器、终端与 Slack 截图）、13 条嵌入推文；图片均引用原文托管地址。本文为全文中文翻译，覆盖全部章节与段落。
 
 原文链接：[How to Build a Software Factory with GPT-6.3 Astra and agent37 overnight ( Full-course )](https://x.com/i/article/2133546164611858432) · [作者发布推文](https://x.com/0xmovez/status/2133566261262995619)
+
+作者配文：GPT-6.3 Astra 是构建自主软件工厂最强的模型，而 99% 的人还在每条提示词上守着看。 / AGENTS.md + 一个工单队列 + Persistent 模式 = 你睡觉时它在交 PR。 / 在这门提示词课程里，我用 8 个步骤演示怎么做：https://x.com/i/article/2133546164611858432
 
 ![封面｜封面图：左侧大字「Software factory on Astra 6.3」（配 OpenAI 标志）与「ships 8 PRs while you sleep · 22:30 → 07:30」「on Agent37 sandboxes · Full-course」；右侧是 3D 插画工厂「GPT-6.3 Astra persistent mode」，传送带上印着 PR 的箱子，标注「Foreman · GPT-6.3 Astra ∞ persistent · briefs · best-of-3」「6 sandboxes one ticket each · PR #412 · WINNER · PARKED」「Cron 22:30 wakes the floor · 12 tickets」「8 PRs ready · 4 parked with notes · 07:30 · verify via exec · diff ≤ 1,500」](https://pbs.twimg.com/media/HZvxlnzX0AACsMZ.jpg)
 
@@ -33,7 +35,7 @@ extra:
 
 OpenAI 于 12 月 11 日发布了这个模型：
 
-> 嵌入推文 @OpenAI（12 月 11 日 19:11 UTC）（含 2 个媒体，未收录）：GPT-6.3 Astra 能端到端地构建此前没有任何模型能构建的东西。 / 包括这段视频。 / 它在编程、视觉设计和专业工作上都树立了前沿——并且一路都是更好的协作者。 / 今天起逐步推出，Plus、Pro 和 Business 在同一套餐下可获得 GPT-6.2 Astra 3 倍的使用量。 / https://openai.com/index/introducing-gpt-6-3-astra/ · https://x.com/OpenAI/status/2131466959531442389
+> 嵌入推文 @OpenAI（12 月 11 日 19:11 UTC）（含 1 个视频，未收录）：GPT-6.3 Astra 能端到端地构建此前没有任何模型能构建的东西。 / 包括这段视频。 / 它在编程、视觉设计和专业工作上都树立了前沿——并且一路都是更好的协作者。 / 今天起逐步推出，Plus、Pro 和 Business 在同一套餐下可获得 GPT-6.2 Astra 3 倍的使用量。 / https://openai.com/index/introducing-gpt-6-3-astra/ · https://x.com/OpenAI/status/2131466959531442389
 
 > **在 alpha 之前，欢迎关注我的 Substack 获取更多内容：**[**substack.com/@0xmovez**](https://substack.com/@0xmovez)
 
@@ -127,7 +129,7 @@ OpenAI 在发布推文里说得很直白：用 Persistent 模式迁移大型代�
 
 Claire Vo 的这次运行就是一张好的夜间工单该有的样子：一件清楚的事、一套用来检查它的测试、12 个小时。
 
-> 嵌入推文 @clairevo（12 月 11 日 20:41 UTC）（含 2 个媒体，未收录）：是的，当然我也做了*真正的*工程，包括让 gpt-6.3 + codex 的 persistent 模式跑 12 小时，从我的仓库里扒掉 25 万行代码 · https://x.com/clairevo/status/2131489547473310050
+> 嵌入推文 @clairevo（12 月 11 日 20:41 UTC）（含 1 张图片，未收录）：是的，当然我也做了*真正的*工程，包括让 gpt-6.3 + codex 的 persistent 模式跑 12 小时，从我的仓库里扒掉 25 万行代码 · https://x.com/clairevo/status/2131489547473310050
 
 Armin 的这次运行就是这里的反面教材。一个开放目标跑了 35 小时，模型一直跑下去，因为没有任何东西告诉它该停。
 
@@ -159,7 +161,7 @@ Armin 的这次运行就是这里的反面教材。一个开放目标跑了 35 �
 
 ![图 4｜Agent37 官网首页截图：顶部「Backed by Y Combinator」徽标，主标题「The Cheapest Sandbox for Agents.」，副标题「94% lower cost than most sandbox providers.」，两个按钮「Start Free →」「Talk to the team」及「$5 free credit」；下方四个选项卡 AGENT HARNESSES / BACKGROUND JOBS / DESKTOP AND BROWSER / DOCKER CONTAINERS，当前选中 AGENT HARNESSES；「Host your agent harness.」区域说明可选用现成的 harness 或自带，并为每位客户把工具、文件和凭据放在独立沙箱里，列出 Hermes、OpenClaw、Claude Code、Codex、OpenCode、Grok、Pi、Your harness 八个选项](https://pbs.twimg.com/media/HZviXhrXgAAiBiD.jpg)
 
-![图 5｜Agent37 文档「System catalog」页面截图：说明 `agent37-` 前缀保留给系统模板，并给出模板表格（Template / What it runs）：agent37-base（纯 Linux 沙箱：Node、Python、git、构建工具和终端，无智能体）、agent37-hermes、agent37-openclaw、agent37-claude-code（在自有 Anthropic 账号上跑 Claude Code：聊天、代码、文件、shell，无浏览器或桌面）、agent37-codex（在自有 OpenAI 账号上跑 Codex：聊天、代码、文件、shell，无浏览器或桌面）、agent37-grok、agent37-opencode、agent37-pi、agent37-n8n、agent37-ubuntu（带 Docker、Compose 与 buildx 的 Ubuntu，仅以 VM 实例形式运行）、agent37-android（Android 14 模拟器、ADB 与浏览器内实时画面，仅以 VM 实例形式运行）](https://pbs.twimg.com/media/HZvij2hWsAAne6s.jpg)
+![图 5｜Agent37 文档「System catalog」页面截图：说明 `agent37-` 前缀保留给系统模板，并给出模板表格（Template / What it runs）：agent37-base（纯 Linux 沙箱：Node、Python、git、构建工具和终端，无智能体）、agent37-hermes、agent37-openclaw、agent37-claude-code（在自有 Anthropic 账号上跑 Claude Code：聊天、代码、文件、shell，无浏览器或桌面）、agent37-codex（在自有 OpenAI 账号上跑 Codex：聊天、代码、文件、shell，无浏览器或桌面）、agent37-grok、agent37-opencode、agent37-pi、agent37-n8n、agent37-ubuntu（带 Docker、Compose 与 buildx 的 Ubuntu，仅以 VM 实例形式运行）、agent37-android（Android 14 模拟器、ADB 与浏览器内实时画面，仅以 VM 实例形式运行）](https://pbs.twimg.com/media/HZvij2hWsAAne6s.png)
 
 > **盒子 1 · 工头：**
 
@@ -278,7 +280,7 @@ OpenAI 的 harness 团队把他们的 AGENTS.md 维持在 100 行左右，指向
 
 Persistent 模式是让 GPT-6.3 Astra 成为工头而不是聊天机器人的关键。它会为一个请求连续工作数小时、甚至超过一天，而在检查之间等待的时间里不消耗任何模型 token。
 
-> 嵌入推文 @OpenAIDevs（12 月 11 日 19:15 UTC）（含 2 个媒体，未收录）：借助 Codex 和 API 中新的 persistent 模式，你可以设定一个截止时间，或者让 GPT-6.3 Astra 不被打断地一直工作到任务完成。 / 用它来迁移大型代码库、模拟人们使用你应用的成千上万种方式，或者接下那些你平时得熬夜一整晚不停提示、且不需要 /goal 的项目。 · https://x.com/OpenAIDevs/status/2131467829304320247
+> 嵌入推文 @OpenAIDevs（12 月 11 日 19:15 UTC）（含 1 个视频，未收录）：借助 Codex 和 API 中新的 persistent 模式，你可以设定一个截止时间，或者让 GPT-6.3 Astra 不被打断地一直工作到任务完成。 / 用它来迁移大型代码库、模拟人们使用你应用的成千上万种方式，或者接下那些你平时得熬夜一整晚不停提示、且不需要 /goal 的项目。 · https://x.com/OpenAIDevs/status/2131467829304320247
 
 > **方案 A · 在工头的终端里使用 Persistent 模式**
 
@@ -331,7 +333,7 @@ agent37 cron add --schedule "0 7 * * 1-5" --timezone Europe/Kyiv \
 
 一次顺利的持久运行是什么样子：Thomas Ricouard 做了一个带实时数据的 1:1 巴黎地铁模拟，几乎是在一次持久运行里一把做完的。
 
-> 嵌入推文 @Dimillian（12 月 11 日 20:07 UTC）（含 2 个媒体，未收录）：我最喜欢的新 GPT-6.3 Astra persistent 模式演示，大概要数巴黎地铁——一个带实时数据的巴黎地铁 1:1 模拟！你既可以当乘客，也可以开列车！这几乎是在一次持久运行里一把做出来的。 / https://metro-paris-simulator.openai.chatgpt.site/ · https://x.com/Dimillian/status/2131480908460957867
+> 嵌入推文 @Dimillian（12 月 11 日 20:07 UTC）（含 1 个视频，未收录）：我最喜欢的新 GPT-6.3 Astra persistent 模式演示，大概要数巴黎地铁——一个带实时数据的巴黎地铁 1:1 模拟！你既可以当乘客，也可以开列车！这几乎是在一次持久运行里一把做出来的。 / https://metro-paris-simulator.openai.chatgpt.site/ · https://x.com/Dimillian/status/2131480908460957867
 
 ---
 
@@ -384,7 +386,7 @@ Davis7 同时跑着数百个 Astra 实例，不得不给他的家用机器写一
 
 你不需要几百个。一个夜间队列配六个并行 worker 就绰绰有余，机器的事由车间来处理：
 
-> 嵌入推文 @davis7（12 月 11 日 20:11 UTC）（含 2 个媒体，未收录）：一个正在给我家用服务器上的所有机器做负载均衡的系统，这样在几百个 6.3 实例同时跑的时候，我才能真正把所有 3D 渲染都跑完 / 7/7 · https://x.com/davis7/status/2131482141611753870
+> 嵌入推文 @davis7（12 月 11 日 20:11 UTC）（含 1 张图片，未收录）：一个正在给我家用服务器上的所有机器做负载均衡的系统，这样在几百个 6.3 实例同时跑的时候，我才能真正把所有 3D 渲染都跑完 / 7/7 · https://x.com/davis7/status/2131482141611753870
 
 > **在 Agent37 上 · 不用唤醒任何东西就能看 worker：**
 
@@ -640,7 +642,7 @@ Dominik Kundel 在 OpenAI 负责 Codex 的开发者体验。
 
 他给 Persistent 模式下的 Astra 一条提示词，预算 6 小时，它就从零写了一个 GPU 渲染器来生成那段片子。这是他的完整提示词：
 
-> 嵌入推文 @dkundel（12 月 11 日 23:53 UTC）（含 2 个媒体，未收录）：这是 GPT-6.3 Astra 在 Persistent 模式下、6 小时预算的一次单条提示词。整个渲染器都是从零构建的。 / 👇 完整提示词 👇 / 你能渲染一段 40 秒的片段吗：驾车穿过一片稀疏的森林，镜头从车内、以司机的视角拍摄。太阳在日落时低悬于左侧。场景应当照片级真实、具有电影感，带有由变形镜头产生的恰当反射和光斑伪影。让景色尽可能令人惊叹。用 C++ 或 Rust 创建你自己的自定义渲染器，在 GPU 上渲染。在这上面工作 6 小时，拿到你能达到的最好结果。 · https://x.com/dkundel/status/2131537806073684464
+> 嵌入推文 @dkundel（12 月 11 日 23:53 UTC）（含 1 个视频，未收录）：这是 GPT-6.3 Astra 在 Persistent 模式下、6 小时预算的一次单条提示词。整个渲染器都是从零构建的。 / 👇 完整提示词 👇 / 你能渲染一段 40 秒的片段吗：驾车穿过一片稀疏的森林，镜头从车内、以司机的视角拍摄。太阳在日落时低悬于左侧。场景应当照片级真实、具有电影感，带有由变形镜头产生的恰当反射和光斑伪影。让景色尽可能令人惊叹。用 C++ 或 Rust 创建你自己的自定义渲染器，在 GPU 上渲染。在这上面工作 6 小时，拿到你能达到的最好结果。 · https://x.com/dkundel/status/2131537806073684464
 
 ```python
 你能渲染一段 40 秒的片段吗：驾车穿过一片稀疏的森林，镜头从车内、

@@ -21,7 +21,7 @@ extra:
 
 原文为中文，以下全文收录，未做翻译，保留原文全部章节与段落。
 
-**出处：** X（Twitter）长文（Article），作者 meng shao（[@shao__meng](https://x.com/shao__meng)，追踪 AI 前沿，精选解读一手技术资料；分享 Agent 构建与 AI Coding 实践；前 CTO｜AI 顾问；公众号/小红书：AI 启蒙小伙伴），发布于 2026 年 12 月 31 日 05:57 UTC（香港时间 12 月 31 日 13:57）；原文约 4600 字（含标点，汉字约 2900 字），正文共 5 个二级小节加「结语」，含封面与图 1–5，正文图为中文信息图（封面中英混合），文内另有 2 个嵌入链接（YouTube 视频与 Felix Rieseberg 原文）；内容为对 AI 自动化博主 Nate Herk 专访 Anthropic 工程负责人 Felix Rieseberg 的对谈总结。原文为中文，以下全文收录，未做翻译。
+**出处：** X（Twitter）长文（Article），作者 meng shao（[@shao__meng](https://x.com/shao__meng)，追踪 AI 前沿，精选解读一手技术资料；分享 Agent 构建与 AI Coding 实践；前 CTO｜AI 顾问；公众号/小红书：AI 启蒙小伙伴），发布于 2026 年 12 月 31 日 05:57 UTC（香港时间 12 月 31 日 13:57）；原文约 4200 字（含标点，汉字约 2900 字），正文共 5 个二级小节加「结语」，含封面与图 1–5，正文图为中文信息图（封面中英混合），文内另有 2 个嵌入链接（YouTube 视频与 Felix Rieseberg 原文）；内容为对 AI 自动化博主 Nate Herk 专访 Anthropic 工程负责人 Felix Rieseberg 的对谈总结。原文为中文，以下全文收录，未做翻译。
 
 原文链接：[别再像 2026 年那样用 Claude ！Anthropic 工程负责人 Felix 拆解 4 类 AI 雄心](https://x.com/i/article/2138512553143857153) · [作者发布推文](https://x.com/shao__meng/status/2138514911944974831)
 
