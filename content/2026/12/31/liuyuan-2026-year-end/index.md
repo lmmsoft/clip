@@ -17,7 +17,7 @@ extra:
 
 **较低相关。** 这是作家、前媒体人刘原的 2026 年新年献辞式年终文章，写这一年的普通人：张雪、王虹等穷孩子的翻身与幸存者偏差，广西横州水库溃坝、西藏吉隆口岸泥石流等灾难，食品安全问题，谭秦东医生等逝者，家族家谱、气候变暖与老同学聚会。全文只在结尾处提到 AI 一次：作者看到一段让自己落泪的视频后说，他知那是 AI 视频，但再先进的 AI、再顶流的编剧，都脑补不出人间最吊诡、最离奇、最凄厉的故事，「现实，才是神一样的编剧」——这是一句关于 AI 创作边界的感慨，没有工具、方法或数据支撑，与 AI 研发效能没有直接关系，**未验证**。其余为个人散文与社会观察，不构成效能参考。
 
-**出处：** 微信公众号「刘原」，作者刘原；发布于 2026 年 12 月 31 日 15:24（北京时间）。全文含封面 1 张与正文图 1–10（含新闻与社交平台截图，图内文字为中文）；原文内嵌 10 条视频号视频和 1 首歌曲（刘欢《弯弯的月亮》），站点无法播放，已在原位置用引用行标注视频号与描述；文末「近期精彩」往期链接、作者简介与商务合作信息未收录。原文为中文，以下直接收录全文，未做翻译。
+**出处：** 微信公众号「刘原」，作者刘原；发布于 2026 年 12 月 31 日 15:24（北京时间）。全文含封面 1 张与正文图 1–10（含新闻与社交平台截图，图内文字为中文）；原文内嵌 10 条视频号视频和 1 首歌曲（刘欢《弯弯的月亮》），站点无法播放，已在原位置用引用行标注视频号与描述；文末「近期精彩」往期链接、作者简介与商务合作信息已保留。原文为中文，以下直接收录全文，未做翻译。
 
 原文链接：
 
@@ -298,3 +298,21 @@ extra:
 愿你们安康。愿你们胃口良好。愿你们眼里的光不熄。
 
 大雪之后，愿我们在2027年里的活体，微笑着再次相逢。
+
+**近期精彩**
+
+[围城二十年](https://mp.weixin.qq.com/s?__biz=MzA3MjQ5NTk2MA==&mid=2650997854&idx=1&sn=1565f06673274e5002250e6744b9b78f&scene=21#wechat_redirect)
+
+[说说皇上那些事儿（一）](https://mp.weixin.qq.com/s?__biz=MzA3MjQ5NTk2MA==&mid=2650997786&idx=1&sn=1a0383be00b3f628869e14fee004ff64&scene=21#wechat_redirect)[（二）](https://mp.weixin.qq.com/s?__biz=MzA3MjQ5NTk2MA==&mid=2650997801&idx=1&sn=0104a5af26af90da6ed69637cf2f733f&scene=21#wechat_redirect)[（三）](https://mp.weixin.qq.com/s?__biz=MzA3MjQ5NTk2MA==&mid=2650997809&idx=1&sn=e8e62d93c6640a51e8d7e883e09ffc86&scene=21#wechat_redirect)[（四）](https://mp.weixin.qq.com/s?__biz=MzA3MjQ5NTk2MA==&mid=2650997825&idx=1&sn=0083c8566ef26cd18bae7f1e5af8e43b&scene=21#wechat_redirect)
+
+[没有什么能够阻挡，我们对野人的向往](https://mp.weixin.qq.com/s?__biz=MzA3MjQ5NTk2MA==&mid=2650997790&idx=1&sn=525e7d6ef9cf90d617f4c4f7babc6346&scene=21#wechat_redirect)
+
+[世界杯在，我们的荷尔蒙就还在](https://mp.weixin.qq.com/s?__biz=MzA3MjQ5NTk2MA==&mid=2650997790&idx=1&sn=525e7d6ef9cf90d617f4c4f7babc6346&scene=21#wechat_redirect)
+
+[因为除夕，我们都成了路上的盲流](https://mp.weixin.qq.com/s?__biz=MzA3MjQ5NTk2MA==&mid=2650997790&idx=1&sn=525e7d6ef9cf90d617f4c4f7babc6346&scene=21#wechat_redirect)
+
+[聂卫平：今世为神，今世亦为人](https://mp.weixin.qq.com/s?__biz=MzA3MjQ5NTk2MA==&mid=2650997790&idx=1&sn=525e7d6ef9cf90d617f4c4f7babc6346&scene=21#wechat_redirect)
+
+刘原 作家、编剧、前媒体人，著有《与尘世相爱》及《丧家犬也有乡愁》、《领先处男半目》、《丢下宝钏走西凉》流氓三部曲。
+
+商务合作--微信/qq/邮箱：2958656392

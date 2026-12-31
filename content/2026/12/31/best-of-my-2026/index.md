@@ -17,7 +17,7 @@ extra:
 
 **较低相关。** 这是微信公众号「霜蟾」作者李召麒的 2026 年摄影年终总结，按十二个月份记录了三亚、山西、扬州、丽江、北京、南京、南疆、帕米尔高原等地的摄影行程，主体是风景、古建与生活记录。与 AI 相关的内容只有几处：开头解释在 AI 已经能直接生成逼真画面的时代为什么还要亲自去拍（拍摄过程与亲身经历是 AI 无法替代的）；文末提到今年双子座流星雨的后期直接交给 Codex，只需要一段 prompt，把混着白天照片的素材一股脑塞给 GPT 6.3 Astra，它就能自动筛选出真正的流星、按星点对齐并叠加地景——这是一条具体的「Agent 处理素材」用法，但原文只有一段描述，没有给出 prompt、流程或效果数据，**未验证**，迁移到其他工作场景需要重新测量；另外提到前一篇是 vibecode 主题的《2026 年Vibe Coding过的30个有趣功能总结》，以及内容平台的算法推荐对创作的影響。其余为个人摄影与旅行记录。
 
-**出处：** 微信公众号「霜蟾」，作者李召麒；发布于 2026 年 12 月 31 日 18:00（北京时间）。全文含封面 1 张与正文图 1–48（均为作者摄影作品，图内基本无文字），图注为原文的月份标题与拍摄地点；文末的往期年度总结链接、小红书推广与关注引导图未收录。原文为中文，以下直接收录全文，未做翻译，保留原文全部段落与图片。
+**出处：** 微信公众号「霜蟾」，作者李召麒；发布于 2026 年 12 月 31 日 18:00（北京时间）。全文含封面 1 张与正文图 1–48（均为作者摄影作品，图内基本无文字），图注为原文的月份标题与拍摄地点；文末的往期年度总结链接与小红书推广文字已保留，关注引导图未收录。原文为中文，以下直接收录全文，未做翻译，保留原文全部段落与图片。
 
 原文链接：
 
@@ -260,3 +260,31 @@ extra:
 但记录本来也不是为了迎合流量——照片就是回忆的外接硬盘，把这一年走过的路、看过的古建、等过的晴天和流星，通过大量照片和定位梳理出来，再结合日历与备忘录，就能拼凑出远比单靠记忆更全面的回忆。而且我也相信，这些留存下来的数字记录，未来某一天在数字世界还会发挥更大的作用。
 
 回顾一年的经历，也在帮自己看清另一件事：人总得找到自己真正擅长的方向。那什么才算擅长的事情？每个人各不相同，但自己去回望自己的过去，答案其实挺直观：如果做某一类事情经常能推进得很顺利，那大概率就是你擅长的事。顺着自己擅长的事情发挥到极致，并避开自己不擅长的事情，往往能跨过些门槛与限制，最终由时间给予些满意的结果。
+
+**往期年度总结回顾**
+
+[Best of my 2025](https://mp.weixin.qq.com/s?__biz=MzIwMTM4NTg0NA==&mid=2652029667&idx=1&sn=e2a761dbb9c4062a0112f0eb84fcb690&scene=21#wechat_redirect)
+
+[Best of my 2024](https://mp.weixin.qq.com/s?__biz=MzIwMTM4NTg0NA==&mid=2652029428&idx=1&sn=4a325ed4c658b92cbc26b6c1ed8f0883&scene=21#wechat_redirect)
+
+[Best of my 2023](https://mp.weixin.qq.com/s?__biz=MzIwMTM4NTg0NA==&mid=2652029101&idx=1&sn=38d462c866c92a2dc1e9adc2dd60f24d&scene=21#wechat_redirect)
+
+[BEST OF MY 2022](http://mp.weixin.qq.com/s?__biz=MzIwMTM4NTg0NA==&mid=2652028378&idx=1&sn=a63375867d3c4b87a2f7cf87a0a0903b&chksm=8d08afc1ba7f26d7e2f475d111c398e3018bb2929186fbaad6f1fd531cbeac7303923ffa6102&scene=21#wechat_redirect)
+
+[BEST OF MY 2021](http://mp.weixin.qq.com/s?__biz=MzIwMTM4NTg0NA==&mid=2652028162&idx=1&sn=97bf7f2cff20a176c41b052d207c3940&chksm=8d08af19ba7f260f98777de08967ed47ae1b4b74733d98c726b2acb848c858a11abe2b196ac8&scene=21#wechat_redirect)
+
+[【2020】十二个月的最美时刻](http://mp.weixin.qq.com/s?__biz=MzIwMTM4NTg0NA==&mid=2652027765&idx=1&sn=55669dfa4339051a5c76c52a12d1063c&chksm=8d08a96eba7f2078564ad5ba6931c517166f8f091cfefca513fa0fe6f2dd10d99bc57bb4476c&scene=21#wechat_redirect)
+
+[Best of my 2019](http://mp.weixin.qq.com/s?__biz=MzIwMTM4NTg0NA==&mid=2652027340&idx=1&sn=63721dd74008866357c2fbd986667dfd&chksm=8d08abd7ba7f22c164f07be3a633480f7b241510a2332cc388057aa2a5cce0753246e4427de2&scene=21#wechat_redirect)
+
+2018每月一图总结
+
+[【2017】如何科学地拍摄出十二个月的最美时刻](http://mp.weixin.qq.com/s?__biz=MzIwMTM4NTg0NA==&mid=2652026600&idx=1&sn=097ec400d105b56dab7906481c3d2425&chksm=8d08a4f3ba7f2de5d56895412039641d0980cecb271e3efaad75342c681f6e5bf077010a1a9e&scene=21#wechat_redirect)
+
+[【2016】十二个月的最美时刻](http://mp.weixin.qq.com/s?__biz=MzIwMTM4NTg0NA==&mid=2652025944&idx=1&sn=b692a4589117a38f292b115839838c99&chksm=8d08a643ba7f2f55ec5525184bd3b7865f2eae52e5de33edbc4932f2a3cc2870882d09889502&scene=21#wechat_redirect)
+
+[【2015】十二个月的最美时刻](http://mp.weixin.qq.com/s?__biz=MzIwMTM4NTg0NA==&mid=402039939&idx=1&sn=2f0675e9f02f316a24567ac8af7fd71b&scene=21#wechat_redirect)
+
+------------------------------
+
+更多短的内容请关注我的小红书：jobsli
