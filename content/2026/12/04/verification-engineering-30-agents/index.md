@@ -16,9 +16,9 @@ extra:
 
 **高度相关。** 文章把「智能体说完成了」这个日常痛点拆成一套可落地的工程层：定义能被程序判定的完成标准（退出码、端到端截图、先红后绿的测试）、把检查锁在改动碰不到的基线分支、只运行 diff 触发的检查、用一份 `evidence.md` 替代逐行读 diff，并用「每交付一次要读几份 diff」和「逃逸 bug 数」来衡量效果。对 AI 研发效能团队来说，它最有价值的地方是把「再加一个审查模型」推进到「用命令和证据约束产出」，并给出了 Stop hook、PreToolUse hook、`checks.json` 这些可以直接搬用的构件。需要提醒的是，文中关于 Anthropic Claude Code 团队内部做法（约 90% 的代码由 Claude 编写和审查、`REVIEW.md` 从基线分支读取、39 项可靠性清单、失败三轮转人工）的数字与流程来自作者转述，本文未做一手核实，标记为**未验证**；「340 行 diff 换 12 行证据」「30 个智能体只读 4 份报告」「带 rubric 的评分者最多提升 10 个百分点」等属于作者个人实践或单一来源数据，迁移到其他组织时需要重新测量。
 
-**出处**　X（Twitter）长文，作者 Arcos（@0xarcos），2026 年 11 月 18 日发布，属 *Field Manual Nº 003: Verification Engineering*。本文为全文中文翻译，覆盖原文全部章节、代码与图表；原文配图 8 张（图内为英文信息图，页脚编号 01/08–08/08），另有封面一张。
+**出处：** X（Twitter）长文，作者 Arcos（@0xarcos），2026 年 11 月 18 日发布，属 *Field Manual Nº 003: Verification Engineering*。本文为全文中文翻译，覆盖原文全部章节、代码与图表；原文配图 8 张（图内为英文信息图，页脚编号 01/08–08/08），另有封面一张。
 
-[Verification Engineering: The $400K Skill of Running 30 Fable 5.2 Agents (Full Course)](https://x.com/0xarcos/status/2123038548580245659)
+原文链接：[Verification Engineering: The $400K Skill of Running 30 Fable 5.2 Agents (Full Course)](https://x.com/0xarcos/status/2123038548580245659)
 
 ![封面｜Verification Engineering：Claude 写了 90% 的代码，3 项检查决定你最终看到什么](https://pbs.twimg.com/media/HXVeQTUWcAAr9fg.png)
 

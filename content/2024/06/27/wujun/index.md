@@ -12,6 +12,10 @@ extra:
   original_lang: 
 ---
 
+**出处：** mp.weixin.qq.com，作者：吴军；原文标题《吴军：大势面前，如何成功？》。
+
+原文链接：[吴军：大势面前，如何成功？](https://mp.weixin.qq.com/s/TXdMYHGn7jSr0XXs6G8OWA)
+
 [![图片](640.webp)](https://mp.weixin.qq.com/s?__biz=MjM5ODk2MTE4NA==&mid=2652813563&idx=1&sn=13959f1dcf44a7a53dc03f8b6e6bf543&scene=21#wechat_redirect)
 
 今天我们像是陷入在了一个怪圈里面。

@@ -18,9 +18,9 @@ extra:
 
 需要结合当下重新评估的内容包括：论文假设所有节点位于同一可信管理域、不提供认证授权、每个服务使用独立 Dynamo 实例、对象通常小于 1 MB 且只支持单键操作，初始设计目标为数百台存储主机；文中的生产数据（如 99.9995% 请求成功、0.00057% 请求出现 2 个版本等）来自 2006–2007 年亚马逊的内部负载与硬件条件，不能直接外推到今天的云原生环境或托管服务。论文中提到的「无数据丢失」与「99.9 分位 200 ms」等经验数字，应结合当前硬件、网络与业务形态重新测量。
 
-**出处**　21st ACM Symposium on Operating Systems Principles（SOSP 2007），2007 年 10 月 14–17 日，美国华盛顿州 Stevenson；作者 Giuseppe DeCandia、Deniz Hastorun、Madan Jampani、Gunavardhan Kakulapati、Avinash Lakshman、Alex Pilchin、Swaminathan Sivasubramanian、Peter Vosshall、Werner Vogels（Amazon.com）；原文为 PDF，含图 1–图 8、表 1–表 2。本文为全文中文翻译，覆盖原文全部章节、脚注与图注；原文为 PDF，无独立封面图，图 N 见原文 PDF 对应页码，图内文字保留英文并附中文说明。
+**出处：** 21st ACM Symposium on Operating Systems Principles（SOSP 2007），2007 年 10 月 14–17 日，美国华盛顿州 Stevenson；作者 Giuseppe DeCandia、Deniz Hastorun、Madan Jampani、Gunavardhan Kakulapati、Avinash Lakshman、Alex Pilchin、Swaminathan Sivasubramanian、Peter Vosshall、Werner Vogels（Amazon.com）；原文为 PDF，含图 1–图 8、表 1–表 2。本文为全文中文翻译，覆盖原文全部章节、脚注与图注；原文为 PDF，无独立封面图，图 N 见原文 PDF 对应页码，图内文字保留英文并附中文说明。
 
-[Dynamo: Amazon's Highly Available Key-value Store](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)
+原文链接：[Dynamo: Amazon's Highly Available Key-value Store](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)
 
 # Dynamo：Amazon 的高可用键值存储
 

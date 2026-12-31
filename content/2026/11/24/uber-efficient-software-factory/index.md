@@ -16,9 +16,9 @@ extra:
 
 **高度相关。** 这篇文章给出了一个可以直接搬用的分析框架：把智能体总开支拆成「用户数 × 人均请求 × 每请求输入 token × 每请求输出 token × 每 token 价格」，再逐项找杠杆。Uber 的结论是，与其只等模型降价，不如消灭零价值的 token 消耗；他们在使用量扩大 7 倍的同时，把每千次请求成本和每次会话成本都压了下来。对研发效能团队而言，文中的度量口径、托管智能体的「按交付计价」方式，以及把交互式会话迁到托管智能体的判断，都比单纯的工具选型更有参考价值。文中降幅来自 Uber 内部环境，换到其他组织必须重新测量。
 
-**出处**　Uber Engineering，Uday Kiran Medisetty，2026 年 8 月 27 日。本文为全文级中文译述，覆盖原文全部章节、数据与图表，非逐句对照翻译；封面与图 1–12 引用 Uber 原图，图内保留英文。
+**出处：** Uber Engineering，Uday Kiran Medisetty，2026 年 8 月 27 日。本文为全文级中文译述，覆盖原文全部章节、数据与图表，非逐句对照翻译；封面与图 1–12 引用 Uber 原图，图内保留英文。
 
-[Uber 英文原文](https://www.uber.com/us/en/blog/efficient-software-factory/) · [全文翻译版](/2026/11/24/uber-efficient-software-factory-translation/index.html)
+原文链接：[Uber 英文原文](https://www.uber.com/us/en/blog/efficient-software-factory/) · [全文翻译版](/2026/11/24/uber-efficient-software-factory-translation/index.html)
 
 ![封面｜AI 开支的构成](https://tb-static.uber.com/prod/udam-assets/08fda4fe-4704-44ec-9cc6-963c4f9acfc3.png)
 

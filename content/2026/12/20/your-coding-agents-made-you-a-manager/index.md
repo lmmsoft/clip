@@ -18,9 +18,9 @@ extra:
 
 需要重新测量的是文中与产品能力、权限和团队实践绑定的细节：例如 auto mode 的默认行为、`/batch` 一次拆成 5 到 30 个任务、`/goal` 每回合检查、作者个人每天运行的四五个后台 agent 等。它们对应特定模型版本和 Claude Code 当前功能，迁移到其他团队时应按自身体量、代码库、模型和合规要求重新评估；文中引用的沃顿研究和 Andy Grove 的管理原则也需要结合具体组织情境理解。
 
-**出处**　X（Twitter）长文，作者 Addy Osmani，2026 年 11 月 8 日（香港时间）。本文为全文中文翻译，覆盖原文全部章节、列表、代码块与图注；含封面与图 1，图片均引用原文托管地址，图内文字保留英文。
+**出处：** X（Twitter）长文，作者 Addy Osmani，2026 年 11 月 8 日（香港时间）。本文为全文中文翻译，覆盖原文全部章节、列表、代码块与图注；含封面与图 1，图片均引用原文托管地址，图内文字保留英文。
 
-[Your coding agents made you a manager](https://x.com/addyosmani/status/2119332146485891501)
+原文链接：[Your coding agents made you a manager](https://x.com/addyosmani/status/2119332146485891501)
 
 ![封面｜你的编程 Agent 让你成了管理者](https://pbs.twimg.com/media/HWfhdJTasAAa-X_.jpg)
 

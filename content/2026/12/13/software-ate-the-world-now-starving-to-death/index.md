@@ -16,9 +16,9 @@ extra:
 
 **高度相关。** 这篇文章表面上谈的是 SaaS 的商业模式，但它描述的正是 AI 研发效能被推到极致之后的产业后果：当生成、迁移和维护软件的成本趋近于零，软件本身的利润率、护城河和按席位收费模式都会崩塌，价值转移到算力规模、分销渠道和真实世界资产。对研发效能团队有两点直接启发：其一，内部工具和定制软件会变成「一次性铝箔」，自建还是采购的评估框架需要重写；其二，AI 生成的软件会越来越多地由智能体而不是人类使用，UI、API 和权限设计要按 agent-first 重新考虑。需要提醒的是，文中大量具体数字（Stack Overflow 提问量、Chegg 市值、Claude Cowork 抹掉 2850 亿美元、ArtCraft 十天克隆 Adobe、Fable 5.2 用 50 小时重建 Excel、2031 年 8 秒生成 Excel 等）均为作者的个人陈述或外推，本文未独立核实；「8 秒」那条曲线是简单的等比外推，不应直接当作预测使用。
 
-**出处**　X（Twitter）长文，作者 Andrew Wilkinson（@awilkinson，Tiny 联合创始人），2026 年 11 月 30 日发布。本文为全文中文翻译，覆盖原文全部章节与段落，逐段对应；原文含 1 段内嵌 GIF，图内为英文。
+**出处：** X（Twitter）长文，作者 Andrew Wilkinson（@awilkinson，Tiny 联合创始人），2026 年 11 月 30 日发布。本文为全文中文翻译，覆盖原文全部章节与段落，逐段对应；原文含 1 段内嵌 GIF，图内为英文。
 
-[Software Ate the World. Now It’s Starving to Death.](https://x.com/awilkinson/status/2127434438682542350)
+原文链接：[Software Ate the World. Now It’s Starving to Death.](https://x.com/awilkinson/status/2127434438682542350)
 
 ![封面｜原文内嵌 GIF：电影《血色将至》中著名的「I drink your milkshake!」一幕](https://pbs.twimg.com/tweet_video_thumb/HYYpCNab0AAKNIv?format=jpg&name=large)
 

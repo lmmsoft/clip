@@ -12,6 +12,10 @@ extra:
   original_lang: und
 ---
 
+**出处：** mp.weixin.qq.com，作者：搜索下载一条；原文标题《2024最拥挤的赛道：离职博主》。
+
+原文链接：[2024最拥挤的赛道：离职博主](https://mp.weixin.qq.com/s/FpUf7pDTOEHkKYZ7f4gDyg)
+
 ▲ 点击蓝字，设为星标，以防失联
 
 ![图片](640.webp)

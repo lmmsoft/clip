@@ -12,6 +12,10 @@ extra:
   original_lang: zh-CN
 ---
 
+**出处：** weibo.com；原文标题《LinkedIn 的... - @宝玉xp的微博 - 微博》（原文语言：zh-CN）。
+
+原文链接：[LinkedIn 的... - @宝玉xp的微博 - 微博](https://weibo.com/1727858283/OpJMBcmfn)
+
 LinkedIn 的这个分享很有价值，他们分享了在构建生成式 AI 产品时的一些宝贵经验教训
 
 他们做的产品时基于 LinkedIn 上的信息流和职位，借助 AI 帮助用户评估是不是和职位匹配、了解某个公司的最新动态、面试和修改个人简历方面的建议，以及其他一些功能。

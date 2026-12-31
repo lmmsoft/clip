@@ -16,9 +16,9 @@ extra:
 
 **高度相关。** 这篇文章给出了 Anthropic 在 PR 数量约每 45 天翻一番的压力下，如何重构代码评审与合并流程的第一手复盘：把审批策略做成细粒度、可演进的确定性系统（Claude Approvals），用真实事故、回滚和问题而不是主观评审意见构建评测集，把 Code Review 优化到能捕获约 80% 的真实事故，再通过每日运行的「外循环」持续校准风险分类器。对研发效能团队最有价值的几个可迁移判断是：只加 AI 评审而不改变「每个变更都要人批准」的瓶颈没有用；应看结果（事故、回滚、修复、阻断）而非评审评论来定义「安全变更」；零人工审批必须配套质量基线与监控，而不仅是放行工具；跨产品统一风险分类往往过严或过松，应允许团队覆写策略。需要说明的是，文中所有数字（合并量、回滚率、API 可用性、评审轮次、上线耗时等）均来自 Anthropic 自己的仓库与产品数据，只适用于其组织与工具体系；迁移到自己的团队时必须重新建立基线并测量。
 
-**出处**　claude.dev（Anthropic）博客 Engineering 栏目，作者 Mohamed Hegazy（Member of Technical Staff），2026 年 12 月 8 日。本文为全文中文翻译，覆盖原文全部章节、列表、表格与图注；含图 1–5（原文内嵌 SVG 图表，已保存为本地文件），图内保留英文。
+**出处：** claude.dev（Anthropic）博客 Engineering 栏目，作者 Mohamed Hegazy（Member of Technical Staff），2026 年 12 月 8 日。本文为全文中文翻译，覆盖原文全部章节、列表、表格与图注；含图 1–5（原文内嵌 SVG 图表，已保存为本地文件），图内保留英文。
 
-[Our PRs doubled every 45 days. Here's how code review kept up.](https://claude.dev/blog/our-prs-doubled-every-45-days/)
+原文链接：[Our PRs doubled every 45 days. Here's how code review kept up.](https://claude.dev/blog/our-prs-doubled-every-45-days/)
 
 ![封面｜claude.dev：我们的 PR 每 45 天翻一番，代码评审如何跟上](https://claude.dev/blog/our-prs-doubled-every-45-days/og.png)
 

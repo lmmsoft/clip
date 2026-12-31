@@ -15,6 +15,10 @@ extra:
 
 ---
 
+**出处：** mp.weixin.qq.com，作者：燕园学子微助手；原文标题《学生年度人物·2022候选人 | 社会学系2021级硕士研究生徐毅萌》（原文语言：zh-CN）。
+
+原文链接：[学生年度人物·2022候选人 | 社会学系2021级硕士研究生徐毅萌](https://mp.weixin.qq.com/s?__biz=MzA3NzE0MjcyMQ==&mid=2656065659&idx=6&sn=7804e9dfae44b53a6874d6e3565eb3a8&chksm=84f277d5b385fec36305a6d4ec669f6276021966d75072a3ed3fe2b86fd55c5cb4b12727f943&scene=27)
+
 ![图片](640.gif)
 
 ![图片](640.1.webp)

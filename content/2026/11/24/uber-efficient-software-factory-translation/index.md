@@ -16,9 +16,9 @@ extra:
 
 **高度相关。** 本文给出一个可直接套用的分析框架：把智能体总开支拆成「用户数 × 人均请求 × 每请求输入 token × 每请求输出 token × 每 token 价格」，逐项度量、逐项优化。Uber 在使用量扩大 7 倍的同时压低了所有单位成本指标。另有[中文译述版](/2026/11/24/uber-efficient-software-factory/index.html)可对照阅读。
 
-**出处与授权**　原文：Uber Engineering，Uday Kiran Medisetty，2026 年 8 月 27 日。本页为经权利人授权发布的全文中文翻译（授权由译者于 2026 年 11 月 24 日确认），非官方译本，版权归原文权利人所有。封面与图 1–12 引用 Uber 原图，图内保留英文。
+**出处与授权：** 原文：Uber Engineering，Uday Kiran Medisetty，2026 年 8 月 27 日。本页为经权利人授权发布的全文中文翻译（授权由译者于 2026 年 11 月 24 日确认），非官方译本，版权归原文权利人所有。封面与图 1–12 引用 Uber 原图，图内保留英文。
 
-[Uber 英文原文](https://www.uber.com/us/en/blog/efficient-software-factory/) · [中文译述版](/2026/11/24/uber-efficient-software-factory/index.html)
+原文链接：[Uber 英文原文](https://www.uber.com/us/en/blog/efficient-software-factory/) · [中文译述版](/2026/11/24/uber-efficient-software-factory/index.html)
 
 ![封面](https://tb-static.uber.com/prod/udam-assets/08fda4fe-4704-44ec-9cc6-963c4f9acfc3.png)
 

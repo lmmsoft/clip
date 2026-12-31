@@ -18,9 +18,9 @@ extra:
 
 需要重新测量的是文中一切与产品行为和团队数据相关的数字与判断：例如 Claude Code 系统提示词移除超过 80% 后编程评测无可测量下降、官方对 auto mode 的默认设置、Projects 的公开测试状态与配额等。它们来自作者所在团队在特定模型版本下的实践，产品和模型会变化，迁移到其他团队时应按自己的仓库、模型配置和权限方案重新验证。
 
-**出处**　X（Twitter）长文，作者 Addy Osmani，2026 年 10 月 29 日（香港时间）。本文为全文中文翻译，覆盖原文全部段落与图注；含封面与图 1–3，图片均引用原文托管地址，图内文字保留英文。
+**出处：** X（Twitter）长文，作者 Addy Osmani，2026 年 10 月 29 日（香港时间）。本文为全文中文翻译，覆盖原文全部段落与图注；含封面与图 1–3，图片均引用原文托管地址，图内文字保留英文。
 
-[You're probably overprompting Claude](https://x.com/addyosmani/status/2115688494865465370)
+原文链接：[You're probably overprompting Claude](https://x.com/addyosmani/status/2115688494865465370)
 
 ![封面｜你大概还在给 Claude 过度提示](https://pbs.twimg.com/media/HVxuqqUagAA_bVB.jpg)
 

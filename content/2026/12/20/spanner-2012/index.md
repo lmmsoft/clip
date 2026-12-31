@@ -18,9 +18,9 @@ extra:
 
 需要结合当下重新评估的是：TrueTime 依赖 Google 数据中心内配备 GPS 接收机与原子钟的 time master 以及专用网络，这套前提在公有云和普通机房里难以原样复制；后续工业界更多采用混合逻辑时钟（HLC）、串行化快照隔离加时间戳等方式在成本与正确性之间折中。此外，论文中的性能数据来自 2012 年左右的硬件、SSD 尚未普及的机房环境，F1 的部署规模和延迟数字不能直接外推。论文中「大多数事务只涉及单个 Paxos 组」「写入延迟受提交等待支配」等结论，在今天云原生数据库与多区域部署的语境下应重新验证。
 
-**出处**　第 10 届 USENIX 操作系统设计与实现研讨会（OSDI 2012），Google（James C. Corbett、Jeffrey Dean 等 26 位作者），2012 年。原文为 PDF，共 14 页，含图 1–6 与表 1–6。本文为全文中文翻译，覆盖原文全部章节、脚注与图注；原文为 PDF，无独立封面图，图 N 见原文 PDF 对应页码，图内文字保留英文并附中文说明。
+**出处：** 第 10 届 USENIX 操作系统设计与实现研讨会（OSDI 2012），Google（James C. Corbett、Jeffrey Dean 等 26 位作者），2012 年。原文为 PDF，共 14 页，含图 1–6 与表 1–6。本文为全文中文翻译，覆盖原文全部章节、脚注与图注；原文为 PDF，无独立封面图，图 N 见原文 PDF 对应页码，图内文字保留英文并附中文说明。
 
-[论文页](https://research.google/pubs/spanner-googles-globally-distributed-database/)　[原文 PDF](https://research.google.com/pubs/archive/39966.pdf)
+原文链接：[论文页](https://research.google/pubs/spanner-googles-globally-distributed-database/)　[原文 PDF](https://research.google.com/pubs/archive/39966.pdf)
 
 ## 摘要
 

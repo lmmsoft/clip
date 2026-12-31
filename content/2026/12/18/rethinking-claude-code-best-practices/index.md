@@ -16,9 +16,9 @@ extra:
 
 **高度相关。** 这篇文章是 Anthropic Claude Code 团队对「最佳实践」的一次系统重写：随着模型能连续自主运行数小时，过去依赖开发者守在回路里逐条批准、纠偏、检查的做法已经不可行；文章按引导、批准、检查、编排四个部分，把原先由人完成的工作迁移到模型、harness（Claude Code 本身）与运行环境（沙箱、云端会话）。内容覆盖 CLAUDE.md 精简、自动模式分类器及其边界、拒绝规则、沙箱、云端环境、验收测试与验证技能、Stop hook、CI 与 CODEOWNERS、先让 Claude 评审、会话编排，最后给出一份可直接粘贴使用的设置提示词。文中数字（例如 1,053 名付费测试者中仅约 14% 发现被替换的危险命令，自动模式拦截了 89%；某些 PR 一夜之间经历五十多轮评审与修复）来自 Anthropic 自身的实验和团队实践，换到其他组织时需要重新测量和校准。
 
-**出处**　claude.dev（Anthropic）博客 Playbooks 栏目，作者 Lydia Hallie（Anthropic，Claude Code 团队），2026 年 12 月 16 日发布。本文为全文中文翻译，覆盖原文全部章节、段落、表格、代码块、提示词与图注；含封面与图 1–12，图片均引用原文托管地址，图内文字保留英文。
+**出处：** claude.dev（Anthropic）博客 Playbooks 栏目，作者 Lydia Hallie（Anthropic，Claude Code 团队），2026 年 12 月 16 日发布。本文为全文中文翻译，覆盖原文全部章节、段落、表格、代码块、提示词与图注；含封面与图 1–12，图片均引用原文托管地址，图内文字保留英文。
 
-[Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/)
+原文链接：[Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/)
 
 ![封面｜claude.dev：重新思考 Claude Code 最佳实践](https://claude.dev/blog/rethinking-claude-code-best-practices/og.png)
 

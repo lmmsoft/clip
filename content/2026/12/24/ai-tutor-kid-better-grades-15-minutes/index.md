@@ -18,9 +18,9 @@ extra:
 
 需要注意：文中「儿子成绩提高」、学校成绩从差变好、9 个提示词的效果，全部来自作者的个人经历和自述，**未验证**，没有对照组，也不构成对任何 AI 家教效果的普遍结论；具体做法只适用于作者的家庭、孩子年龄、母语环境和所用工具，迁移到其他场景时需要重新测试。
 
-**出处**　X（Twitter）长文（X Article），作者 Antonio Margheriti（@0xAMargheriti），2026 年 12 月 23 日（UTC）。本文为全文中文翻译，覆盖原文全部章节、开场 9 条要点、9 节正文、9 个提示词以及图 1–8 的图注；文中链接指向原站的 ChatGPT、Claude 与 Gemini 页面。图片引用原文托管地址，图内文字为英文。
+**出处：** X（Twitter）长文（X Article），作者 Antonio Margheriti（@0xAMargheriti），2026 年 12 月 23 日（UTC）。本文为全文中文翻译，覆盖原文全部章节、开场 9 条要点、9 节正文、9 个提示词以及图 1–8 的图注；文中链接指向原站的 ChatGPT、Claude 与 Gemini 页面。图片引用原文托管地址，图内文字为英文。
 
-[How I Used AI to Help My Kid Get Better Grades - Only 15 Minutes a Day (9 Prompts)](https://x.com/0xAMargheriti/status/2135676651614667105)
+原文链接：[How I Used AI to Help My Kid Get Better Grades - Only 15 Minutes a Day (9 Prompts)](https://x.com/0xAMargheriti/status/2135676651614667105)
 
 ![封面｜我如何用 AI 帮孩子提高成绩：私人家教、每天 15 分钟、每月 20 美元](https://pbs.twimg.com/media/HaNx4BqWAAAHDAz.png)
 

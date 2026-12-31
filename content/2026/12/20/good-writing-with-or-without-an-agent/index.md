@@ -18,9 +18,9 @@ extra:
 
 需要注意：文中 Pangram 的检测结果（例如原文结尾图 1 的 Fully Human-Written、AI 0%、Human 100%，以及作者书稿两版对比的个人体验）、对 Opus 5.5 等模型文笔的判断，以及「一分钟得到还不错的版本」等说法，都来自作者个人经验和特定工具/模型版本，并非可复现的基准；Pangram 本身也被作者承认偶尔误判。迁移到其他团队或写作场景时，应使用自己的文本和当前模型重新测试。
 
-**出处**　X（Twitter）长文，作者 Addy Osmani，2026 年 12 月 8 日（UTC）。本文为全文中文翻译，覆盖原文全部章节、段落、引文与结论；含封面与图 1，图片引用原文托管地址，图内文字保留英文。
+**出处：** X（Twitter）长文，作者 Addy Osmani，2026 年 12 月 8 日（UTC）。本文为全文中文翻译，覆盖原文全部章节、段落、引文与结论；含封面与图 1，图片引用原文托管地址，图内文字保留英文。
 
-[Good writing, with or without an agent](https://x.com/addyosmani/status/2130198795678015606)
+原文链接：[Good writing, with or without an agent](https://x.com/addyosmani/status/2130198795678015606)
 
 ![封面｜好文章，无论有没有 agent](https://pbs.twimg.com/media/HY_8d4makAEpJBu.jpg)
 

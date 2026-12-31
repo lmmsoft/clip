@@ -18,9 +18,9 @@ extra:
 
 需要重新测量的是文中所有来自 Anthropic 内部的数据与做法：约 90% 的代码由 Claude 编写和评审、独立评分者对照 rubric 让任务成功率最多提升 10 个百分点、可靠性清单的 39 项条目与每次通常触发 3 到 10 项、某项检查失败三轮后交给人处理、commit 门禁在同一会话连续被阻止两次后放行等，都来自 Claude Code 团队自己的仓库、模型版本与流程，并非通用基准；迁移到其他组织时应按自身代码库、风险评估与工具链重新测量和校准。
 
-**出处**　X（Twitter）长文，作者 Addy Osmani，2026 年 11 月 17 日发布。本文为全文中文翻译，覆盖原文全部章节、段落、列表与图注；含封面与图 1–2，图片均引用原文托管地址，图内文字保留英文。
+**出处：** X（Twitter）长文，作者 Addy Osmani，2026 年 11 月 17 日发布。本文为全文中文翻译，覆盖原文全部章节、段落、列表与图注；含封面与图 1–2，图片均引用原文托管地址，图内文字保留英文。
 
-[How the Claude Code team thinks about verification](https://x.com/addyosmani/status/2122590683055993308)
+原文链接：[How the Claude Code team thinks about verification](https://x.com/addyosmani/status/2122590683055993308)
 
 ![封面｜Claude Code 团队如何看待验证：值得投入的 3 种测试（E2E、Property、Differential）](https://pbs.twimg.com/media/HXS3lWqbkAAWZHW.jpg)
 

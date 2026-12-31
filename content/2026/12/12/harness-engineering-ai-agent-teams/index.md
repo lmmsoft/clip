@@ -18,7 +18,7 @@ extra:
 
 **出处：** X Article，0xPontiuz，2026 年 12 月 5 日（香港时间）；正文图 1–4，图中文字为英文。文中嵌入的 X 帖子保留链接。
 
-[Harness Engineering: How to Build AI Agent Teams That Actually Work](https://x.com/0xpontiuz/status/2129232013731176610)
+原文链接：[Harness Engineering: How to Build AI Agent Teams That Actually Work](https://x.com/0xpontiuz/status/2129232013731176610)
 
 ![封面｜Harness 工程与智能体团队](https://pbs.twimg.com/media/HYxxHauWUAAvyMe.png)
 

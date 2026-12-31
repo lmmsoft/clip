@@ -16,9 +16,9 @@ extra:
 
 **部分相关。** 这不是一篇效能数据报告，而是一份把 LLM 应用工程压缩成五张图的入门速查：模型怎么出词、RAG 怎么补知识、agent 怎么循环、eval 怎么当测试、微调与推理怎么权衡。对研发效能团队的价值在于它给出了几个可以直接落到工程决策上的判断——「prompt → RAG → 微调」的升级顺序、没有 eval 的改动等于猜、以及 agent 的误差会按步数复利。文中 1,000 词约 1,300 token、单步 95% 成功率跑 10 步约 60% 这类数字是通用估算，换到具体模型、语言和代码库都需要重新测量。
 
-**出处**　X（Twitter）图文推文，作者 Vineer（@vineerpasam），2026 年 11 月 29 日发布。原文是 5 张英文信息图（第 1–5 页），本文按原图页码顺序逐页全文翻译，覆盖五页的全部章节与条目；图片引用原文托管地址，图内文字保留英文原貌。
+**出处：** X（Twitter）图文推文，作者 Vineer（@vineerpasam），2026 年 11 月 29 日发布。原文是 5 张英文信息图（第 1–5 页），本文按原图页码顺序逐页全文翻译，覆盖五页的全部章节与条目；图片引用原文托管地址，图内文字保留英文原貌。
 
-[AI Engineering in 5 pages](https://x.com/vineerpasam/status/2127010361530519958) · [作者主页](https://x.com/vineerpasam)
+原文链接：[AI Engineering in 5 pages](https://x.com/vineerpasam/status/2127010361530519958) · [作者主页](https://x.com/vineerpasam)
 
 ![封面｜AI 工程五页通：LLM 基础](https://pbs.twimg.com/media/HYSoGShbkAAb27Z?format=jpg&name=large)
 

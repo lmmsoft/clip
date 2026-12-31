@@ -14,6 +14,10 @@ extra:
 
 ---
 
+**出处：** www.shuiku.cc；原文标题《你的眼中写着怯懦 #1960_水库论坛》（原文语言：zh-CN）。
+
+原文链接：[你的眼中写着怯懦 #1960_水库论坛](http://www.shuiku.cc/meirong/1388.html)
+
 ![](1I913I44-0.jpg)
 
 ## 你的眼中写着怯懦 <sub><span>#1960</span></sub>

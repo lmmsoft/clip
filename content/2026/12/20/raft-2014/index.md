@@ -20,7 +20,7 @@ extra:
 
 需要结合当下重新评估的内容包括：文中的用户研究样本较小（43 名学生）；性能数据来自 2014 年的实现与五节点集群；提到的「约 25 个独立第三方开源实现」等生态数据已经过时；正式规约与安全证明在论文写作时仍标注为进行中的工作。当前工程实践大多直接使用成熟的 Raft 实现库（如 etcd/raft、raft-rs）并配合工程化最佳实践，而不是照论文从零实现。
 
-**出处**　USENIX Annual Technical Conference（ATC 2014），作者 Diego Ongaro、John Ousterhout（斯坦福大学），2014 年；原文为扩展版 PDF（发布于 2014 年 5 月 20 日），含图 1–16 与表 1。本文为全文中文翻译，覆盖原文全部章节、脚注与图注；原文为 PDF，无独立封面图，图 N 见原文 PDF 对应页码，图内文字保留英文并附中文说明。
+**出处：** USENIX Annual Technical Conference（ATC 2014），作者 Diego Ongaro、John Ousterhout（斯坦福大学），2014 年；原文为扩展版 PDF（发布于 2014 年 5 月 20 日），含图 1–16 与表 1。本文为全文中文翻译，覆盖原文全部章节、脚注与图注；原文为 PDF，无独立封面图，图 N 见原文 PDF 对应页码，图内文字保留英文并附中文说明。
 
 原文链接：[会议页](https://www.usenix.org/conference/atc14/technical-sessions/presentation/ongaro) ｜ [原文 PDF（Extended Version）](https://raft.github.io/raft.pdf)
 

@@ -18,9 +18,9 @@ extra:
 
 需要结合当下重新评估的是：文中硬件侧的例子（固态硬盘垃圾回收、CPU 功耗限制导致的降频、设备节能模式）反映的是 2013 年的设备特性；Google 当年的集群与存储系统形态也并非通用前提；今天来自成熟负载均衡器、服务网格的超时与重试策略、公有云弹性伸缩、以及 AI 推理特有的排队与批处理抖动，都需要用本文的思路重新衡量，而不应照搬文中的具体数字与实现。
 
-**出处**　Communications of the ACM，第 56 卷第 2 期，2013 年 2 月，第 74–80 页；作者 Jeffrey Dean、Luiz André Barroso；原文为 PDF，含图 1（原文未编号，见原文 PDF 第 4 页 / 期刊第 77 页）与表 1、表 2（表 1 见原文 PDF 第 4 页，表 2 见原文 PDF 第 5 页）；原文 PDF 第 2 页（期刊第 75 页）为无图注的整页插图（Giacomo Marchesi 绘），原文无独立封面图。本文为全文中文翻译，覆盖原文全部章节、脚注与图注；原文为 PDF，无独立封面图，图 N 见原文 PDF 对应页码，图内文字保留英文并附中文说明。
+**出处：** Communications of the ACM，第 56 卷第 2 期，2013 年 2 月，第 74–80 页；作者 Jeffrey Dean、Luiz André Barroso；原文为 PDF，含图 1（原文未编号，见原文 PDF 第 4 页 / 期刊第 77 页）与表 1、表 2（表 1 见原文 PDF 第 4 页，表 2 见原文 PDF 第 5 页）；原文 PDF 第 2 页（期刊第 75 页）为无图注的整页插图（Giacomo Marchesi 绘），原文无独立封面图。本文为全文中文翻译，覆盖原文全部章节、脚注与图注；原文为 PDF，无独立封面图，图 N 见原文 PDF 对应页码，图内文字保留英文并附中文说明。
 
-[论文页](https://research.google/pubs/the-tail-at-scale/)　[原文 PDF 镜像](https://cseweb.ucsd.edu/classes/sp18/cse124-a/post/schedule/p74-dean.pdf)　[DOI](https://doi.org/10.1145/2408776.2408794)
+原文链接：[论文页](https://research.google/pubs/the-tail-at-scale/)　[原文 PDF 镜像](https://cseweb.ucsd.edu/classes/sp18/cse124-a/post/schedule/p74-dean.pdf)　[DOI](https://doi.org/10.1145/2408776.2408794)
 
 *原文副标题：容忍延迟可变性的软件技术，对于构建响应灵敏的大规模 Web 服务至关重要。*
 

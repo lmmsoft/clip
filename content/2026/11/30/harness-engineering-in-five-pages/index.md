@@ -16,9 +16,9 @@ extra:
 
 **高度相关。** 这是一份把「agent 外围工程」压缩成五张图的速查：harness（模型外面的整套脚手架）如何决定同一个模型的表现，上下文、工具、反馈和长任务各自该怎么设计。对研发效能团队来说，它最有价值的判断是：模型能力的差距可以靠环境设计追平——把错误变成永久性的规则或检查，让 agent 自己验证，把长任务拆给规划、构建、评估三个角色。文中「OpenAI 团队五个月零手写代码」「Anthropic 示例应用 200 多项功能」都来自原文所引组织的具体案例，迁移到别的代码库、语言与模型时必须重新测量。
 
-**出处**　X（Twitter）图文推文，作者 Vineer（@vineerpasam），2026 年 11 月 30 日（香港时间）发布。原文是 5 张英文信息图（第 1–5 页），本文按原图页码顺序逐页全文翻译，覆盖五页的全部章节、条目与图示文字；图片引用原文托管地址，图内文字保留英文原貌。
+**出处：** X（Twitter）图文推文，作者 Vineer（@vineerpasam），2026 年 11 月 30 日（香港时间）发布。原文是 5 张英文信息图（第 1–5 页），本文按原图页码顺序逐页全文翻译，覆盖五页的全部章节、条目与图示文字；图片引用原文托管地址，图内文字保留英文原貌。
 
-[Harness Engineering in 5 pages](https://x.com/vineerpasam/status/2127110215455985751) · [作者主页](https://x.com/vineerpasam)
+原文链接：[Harness Engineering in 5 pages](https://x.com/vineerpasam/status/2127110215455985751) · [作者主页](https://x.com/vineerpasam)
 
 ![封面｜Agent = 模型 + harness，三层工程嵌套关系](https://pbs.twimg.com/media/HYUDQqebYAEUycp?format=jpg&name=large)
 

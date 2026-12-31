@@ -16,9 +16,9 @@ extra:
 
 **高度相关。** 本文是 Anthropic 针对「AI 原生软件开发生命周期（SDLC）」给出的落地路线图：先列出开始前必须满足的五项前提，再用三步走——对齐整体目标、找到最长等待的瓶颈、修复这一个瓶颈——把一个团队真实发生的变更跑完整条流程。文中涉及 Claude Code 的团队使用习惯、代码评审与审批门禁、验证循环、影子模式、评测集和风险分级，都是 AI 研发效能建设中的通用抓手；其中的组织数字（如 Stripe 的 1,370 名工程师、内部沙箱降低 84% 权限提示、Claude Code 团队 PR 合并翻倍且回滚占比下降超过 40% 等）来自 Anthropic 自身或客户案例，换到其他组织时需要重新建立基线测量。
 
-**出处**　Claude（Anthropic）文章，作者 Louis Claxton（Anthropic 前置部署工程师）、Reshmi Krishna（Anthropic 应用 AI 负责人）、Bernard Park（Anthropic 技术团队成员），2026 年 12 月 17 日发布。本文为全文中文翻译，覆盖原文全部章节、段落、表格、清单与常见问题；含封面与图 1–8，图片均引用原文托管地址，图内文字保留英文。
+**出处：** Claude（Anthropic）文章，作者 Louis Claxton（Anthropic 前置部署工程师）、Reshmi Krishna（Anthropic 应用 AI 负责人）、Bernard Park（Anthropic 技术团队成员），2026 年 12 月 17 日发布。本文为全文中文翻译，覆盖原文全部章节、段落、表格、清单与常见问题；含封面与图 1–8，图片均引用原文托管地址，图内文字保留英文。
 
-[The path to an AI-native SDLC: where and how to start](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)
+原文链接：[The path to an AI-native SDLC: where and how to start](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)
 
 ![封面｜通往 AI 原生 SDLC 的路径：从哪里开始、如何开始](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start/opengraph-image/og)
 

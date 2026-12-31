@@ -16,9 +16,9 @@ extra:
 
 **高度相关。** 这是上一篇《Uber 如何高效运营软件工厂》的续篇：前文讲怎么把智能体的单位成本降下来，本文讲支撑这件事的组织机制——把可复用的工作流写成 skill，用 Git 统一分发，用遥测和 eval 持续度量质量与成本，再让智能体自己提交缺陷报告形成改进闭环。对研发效能团队最有参考价值的三点：按调用次数和会话成本核算 skill 的投入产出；用「带 skill / 不带 skill」的盲测消融证明 skill 是否真的有用；把 eval 通过率 70%–90% 视为比 100% 更可信的信号。
 
-**出处**　Uber Engineering，Andrew Mager、Jason Varbedain、Uday Kiran Medisetty，2026 年 11 月 23 日。本文为全文级中文译述，覆盖原文全部章节、数据与图表，非逐句对照翻译；封面与图 1–16 引用 Uber 原图，图内保留英文；文中数据均来自 Uber 内部，迁移到其他组织需重新测量。
+**出处：** Uber Engineering，Andrew Mager、Jason Varbedain、Uday Kiran Medisetty，2026 年 11 月 23 日。本文为全文级中文译述，覆盖原文全部章节、数据与图表，非逐句对照翻译；封面与图 1–16 引用 Uber 原图，图内保留英文；文中数据均来自 Uber 内部，迁移到其他组织需重新测量。
 
-[Uber 英文原文](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/) · [全文翻译版](/2026/11/24/uber-agent-skills-evals-translation/index.html)
+原文链接：[Uber 英文原文](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/) · [全文翻译版](/2026/11/24/uber-agent-skills-evals-translation/index.html)
 
 ![封面｜Agent Skill 的生命周期：构建、运行、度量、评估、改进，并回传指标](https://tb-static.uber.com/prod/udam-assets/b29beefb-8911-453c-9ba8-48a35e635241.png)
 

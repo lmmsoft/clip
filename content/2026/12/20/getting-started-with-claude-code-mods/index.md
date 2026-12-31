@@ -18,9 +18,9 @@ extra:
 
 需要重新测量的是文中与产品 API 和权限行为绑定的细节：例如 mods 的 API 可能随版本变化、`~/.claude/dev-mods/<session-id>/` 的清理与持久化方式、`claude plugin validate` 的校验内容、Blast Radius 对命令文本的解析边界（拼接、别名和脚本可绕过），以及社区插件的第三方代码安全风险。它们对应当前版本的 Claude Code，迁移到其他团队或环境时应重新验证版本、权限模型与代码来源。
 
-**出处**　X（Twitter）长文，作者 Addy Osmani，2026 年 10 月 28 日（香港时间）。本文为全文中文翻译，覆盖原文全部章节、列表、代码块、嵌入推文与图注；含封面、6 段视频/动图与图 1–5，图片与视频均引用原文托管地址，图内文字保留英文。
+**出处：** X（Twitter）长文，作者 Addy Osmani，2026 年 10 月 28 日（香港时间）。本文为全文中文翻译，覆盖原文全部章节、列表、代码块、嵌入推文与图注；含封面、6 段视频/动图与图 1–5，图片与视频均引用原文托管地址，图内文字保留英文。
 
-[Getting started with Claude Code Mods](https://x.com/addyosmani/status/2115326629488824753)
+原文链接：[Getting started with Claude Code Mods](https://x.com/addyosmani/status/2115326629488824753)
 
 ![封面｜Claude Code Mods 入门](https://pbs.twimg.com/media/HVr9iXNbIAAB7Yn.jpg)
 

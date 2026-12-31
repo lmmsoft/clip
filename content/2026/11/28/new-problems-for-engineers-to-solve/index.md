@@ -16,9 +16,9 @@ extra:
 
 **高度相关。** 作者是 Anthropic 的平台负责人，文章没有停留于「agent 能做什么」的乐观叙事，而是把多智能体系统要真正落地所必须解决的工程问题逐项摊开：基础设施（Kubernetes 为何不再适配）、身份认证与授权（OBO / 同意 / 智能体互信）、安全与隔离（漏洞、注入、爆炸半径）、监控与叫停（OTel 追踪、kill switch）。对 AI 研发效能团队来说，这是一份把「让 agent 真正可靠地干活」拆解成可排期工程任务的问题清单，可以直接拿来对照自己 agent 平台的短板。文中没有给出可量化的基准数据，具体的平台举例（Agent Substrate、OTel 等）属于作者的观察与判断，迁移到别的组织时需要结合自身栈重新评估。
 
-**出处**　X（Twitter）长文，作者 Katelyn Lesse（Anthropic 平台负责人，此前在 Stripe、Betterment），2026 年 10 月 26 日发布。本文为全文中文翻译，覆盖原文全部章节与段落，逐段对应；原文正文无插图，仅一张封面头图（图内为英文）。
+**出处：** X（Twitter）长文，作者 Katelyn Lesse（Anthropic 平台负责人，此前在 Stripe、Betterment），2026 年 10 月 26 日发布。本文为全文中文翻译，覆盖原文全部章节与段落，逐段对应；原文正文无插图，仅一张封面头图（图内为英文）。
 
-[The new set of problems for engineers to solve](https://x.com/katelyn_lesse/status/2114542280535318557)
+原文链接：[The new set of problems for engineers to solve](https://x.com/katelyn_lesse/status/2114542280535318557)
 
 ![封面｜原文头图](https://pbs.twimg.com/media/HVhbzqcbMAAxo-n.png)
 

@@ -16,9 +16,9 @@ extra:
 
 **部分相关。** 这篇 2004 年的 OSDI 论文不是讲 AI 辅助研发的，而是讲分布式批处理：如何用 Map 和 Reduce 两个原语，在数千台普通机器上可靠、自动地并行处理 TB 级数据。它与 AI 研发效能的连接点主要有两层：第一，它把并行化、容错、数据分发和负载均衡这些分布式系统的繁琐细节收进一个库，让没有分布式系统经验的程序员也能写大规模数据处理程序——这与今天把复杂基础设施封装给业务开发者的平台工程思路一致；第二，数据并行执行、以重新执行实现容错、拖尾任务（straggler）备份、数据本地性调度等模式，仍是今天数据处理管道、特征工程与模型训练流水线的底层思想，很多分布式机器学习框架的数据并行与聚合过程仍能看到 Map/Shuffle/Reduce 的影子。需要结合当下重新评估的是：论文实现依托 Google 内部 GFS、批处理调度系统与 2004 年的集群硬件（IDE 磁盘、百兆/千兆以太网、单 master 状态常驻内存），中间结果落盘式 shuffle 在今天大多已被内存计算、对象存储与流式/迭代引擎替代；单 master、同步批次式的执行假设也与今天的弹性云原生架构不同。因此更适合把它当作「用受限编程模型换取自动化与容错」的设计范例来读，而不必照搬其实现细节。
 
-**出处**　OSDI 2004（第 6 届操作系统设计与实现研讨会），Jeffrey Dean、Sanjay Ghemawat，2004 年，原文为 PDF，图 1–4，表 1；本文为全文中文翻译，覆盖原文全部章节、脚注与图注；原文为 PDF，无独立封面图，图 N 见原文 PDF 对应页码，图内文字保留英文并附中文说明。
+**出处：** OSDI 2004（第 6 届操作系统设计与实现研讨会），Jeffrey Dean、Sanjay Ghemawat，2004 年，原文为 PDF，图 1–4，表 1；本文为全文中文翻译，覆盖原文全部章节、脚注与图注；原文为 PDF，无独立封面图，图 N 见原文 PDF 对应页码，图内文字保留英文并附中文说明。
 
-[论文页](https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/) · [原文 PDF](https://storage.googleapis.com/gweb-research2023-media/pubtools/4449.pdf)
+原文链接：[论文页](https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/) · [原文 PDF](https://storage.googleapis.com/gweb-research2023-media/pubtools/4449.pdf)
 
 ---
 

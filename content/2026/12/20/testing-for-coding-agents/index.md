@@ -18,9 +18,9 @@ extra:
 
 需要重新测量的是文中来自原文团队的数字和判断：Claude Code 团队约 90% 的代码由 Claude 编写、无验证回路时一次只能跑一两个 Claude 而有验证回路时可以跑几十个，这些来自作者所在团队的具体实践与工具配置，迁移到其他团队时应结合自己的代码库、测试基础与模型重新评估。
 
-**出处**　X（Twitter）长文，作者 Addy Osmani，2026 年 12 月 18 日（香港时间）。本文为全文中文翻译，覆盖原文全部章节、列表、编号步骤与图注；含封面与图 1–8，图片均引用原文托管地址，图内文字保留英文。
+**出处：** X（Twitter）长文，作者 Addy Osmani，2026 年 12 月 18 日（香港时间）。本文为全文中文翻译，覆盖原文全部章节、列表、编号步骤与图注；含封面与图 1–8，图片均引用原文托管地址，图内文字保留英文。
 
-[Testing for coding agents](https://x.com/addyosmani/status/2133821323004760171)
+原文链接：[Testing for coding agents](https://x.com/addyosmani/status/2133821323004760171)
 
 ![封面｜编程 Agent 测试金字塔：从 types, lint, build 到 TLA+ 的六层测试](https://pbs.twimg.com/media/HZy7mYNbUAA7Emz.jpg)
 

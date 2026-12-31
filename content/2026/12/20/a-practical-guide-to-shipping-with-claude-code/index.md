@@ -18,9 +18,9 @@ extra:
 
 需要重新测量的是文中与产品行为、权限和计费相关的具体设定与数字：例如 watch 最长持续七天、同一问题最多推送 3 次、模式写成规则的门槛「至少 2 个 PR」、observe 模式运行一两周后复查、nit 上限 5 条、五分钟后重跑等，都来自作者所在团队的实践和产品当前的行为；处于 beta 的功能、计费方式和权限模型可能变化，迁移到其他组织时应按自己的仓库、GitHub 方案与模型重新测试。
 
-**出处**　X（Twitter）长文，作者 Addy Osmani，2026 年 11 月 25 日（香港时间）。本文为全文中文翻译，覆盖原文全部章节、列表、代码块与图注；含封面与图 1–14，图片均引用原文托管地址，图内文字保留英文。
+**出处：** X（Twitter）长文，作者 Addy Osmani，2026 年 11 月 25 日（香港时间）。本文为全文中文翻译，覆盖原文全部章节、列表、代码块与图注；含封面与图 1–14，图片均引用原文托管地址，图内文字保留英文。
 
-[A practical guide to shipping with Claude Code](https://x.com/addyosmani/status/2125492213903978917)
+原文链接：[A practical guide to shipping with Claude Code](https://x.com/addyosmani/status/2125492213903978917)
 
 ![封面｜用 Claude Code 交付代码的实用指南：从 PR 打开到合并的时间线](https://pbs.twimg.com/media/HX8pAXbbwAAulr7.jpg)
 

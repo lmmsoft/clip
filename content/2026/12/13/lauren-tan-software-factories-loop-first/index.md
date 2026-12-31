@@ -18,9 +18,9 @@ extra:
 
 需要重新测量的，是文中的 token 成本、PR 数量和团队环境数据。两位对谈者都在 xAI / SpaceX SI 的 Grok Bot 团队工作，Lauren 在节目里自嘲被叫作「token princess」，并明确承认团队拥有「无限 token」这类资源条件；这些前提不能直接外推到所有组织。
 
-**出处**　Matt Palmer 的 YouTube 频道，2026 年 12 月 11 日发布；原始内容为 2026 年 12 月 9 日（周三）在 X 上的直播，时长 1 小时 32 分 41 秒。本文依据 YouTube 平台自动生成的英文字幕（2917 条 cue，覆盖 0:00–1:32:39）按原视频章节完整译写；自动字幕可能存在专名、数字与口误识别错误，引号内为据上下文的中文意译，不是逐字对应的官方逐字稿。引用具体说法时请以原视频为准。
+**出处：** Matt Palmer 的 YouTube 频道，2026 年 12 月 11 日发布；原始内容为 2026 年 12 月 9 日（周三）在 X 上的直播，时长 1 小时 32 分 41 秒。本文依据 YouTube 平台自动生成的英文字幕（2917 条 cue，覆盖 0:00–1:32:39）按原视频章节完整译写；自动字幕可能存在专名、数字与口误识别错误，引号内为据上下文的中文意译，不是逐字对应的官方逐字稿。引用具体说法时请以原视频为准。
 
-[Software factories, the future of engineering, and mindset with Lauren Tan](https://www.youtube.com/watch?v=7_kbBlaCQ9k) · [X 原直播帖](https://x.com/mattyp/status/2131403649116979420)
+原文链接：[Software factories, the future of engineering, and mindset with Lauren Tan](https://www.youtube.com/watch?v=7_kbBlaCQ9k) · [X 原直播帖](https://x.com/mattyp/status/2131403649116979420)
 
 ![封面｜Matt Palmer 与 Lauren Tan 的软件工厂对谈](https://i.ytimg.com/vi/7_kbBlaCQ9k/maxresdefault.jpg)
 

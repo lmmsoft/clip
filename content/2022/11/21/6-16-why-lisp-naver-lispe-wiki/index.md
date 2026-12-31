@@ -12,6 +12,10 @@ extra:
   original_lang: en
 ---
 
+**出处：** github.com，作者：naver；原文标题《Why Lisp》（原文语言：en）。
+
+原文链接：[Why Lisp](https://github.com/naver/lispe/wiki/6.16-Why-Lisp)
+
 _Lisp_ is not dead. For a language born at the end of the 50's, this is a happy but also very surprising fact. The success of [_Clojure_](https://clojure.org/) or the remarkable resistance of [_Common Lisp_](https://fr.wikipedia.org/wiki/Common_Lisp) represent a kind of anomaly in a world dominated by _javascript_ and _Python_... By the way, _javascript_ is in fact a _Lisp_ in disguise.
 
 _Lisp_ 并没有死。 对于一门诞生于 50 年代末的语言来说，这是一个令人高兴但也非常令人惊讶的事实。 的成功 [_Clojure_](https://clojure.org/) 的显着抵抗 [_或 Common Lisp_](https://fr.wikipedia.org/wiki/Common_Lisp) 主导的世界中的一种反常现象 _代表了在由 javascript_ 和 _Python_ ……顺便说一句， _javascript_ 实际上是伪装的 _Lisp_ 。

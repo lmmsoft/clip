@@ -18,9 +18,9 @@ extra:
 
 需要注意：6,806 个 PR、每天 220 个、峰值 500 个工作代理、302 个 Bazel 模块、7,354 个需求 ID、17% 的提交发生在太平洋时间午夜至早 6 点、单条 PR 150 行上限等数字和做法，都是 Grok Build 团队对自身项目的自述，**未验证**，且只适用于原文组织的特定产品、代码库与工具链（Bazel、Kotlin、自托管 Android 模拟器池）；迁移到其他团队时需要重新测量与校准。
 
-**出处**　Grok Build News（grok.com），作者 Jeff Hurray、Vladimir Tagakov，2026 年 12 月 22 日发布。本文为全文中文翻译，覆盖原文全部章节、段落、要点列表、对照表与图注。原文含 1 张累计 PR 折线图和 4 张示意图，均为页面内嵌 SVG/HTML 图形，没有可直接外链的图片文件地址，因此按原文图注、图内文字与无障碍说明整理为文字描述，未改动内容。
+**出处：** Grok Build News（grok.com），作者 Jeff Hurray、Vladimir Tagakov，2026 年 12 月 22 日发布。本文为全文中文翻译，覆盖原文全部章节、段落、要点列表、对照表与图注。原文含 1 张累计 PR 折线图和 4 张示意图，均为页面内嵌 SVG/HTML 图形，没有可直接外链的图片文件地址，因此按原文图注、图内文字与无障碍说明整理为文字描述，未改动内容。
 
-[Bringing order to agents: 6,806 PRs in a month for Android](https://grok.com/news/how-we-built-grok-android)
+原文链接：[Bringing order to agents: 6,806 PRs in a month for Android](https://grok.com/news/how-we-built-grok-android)
 
 ![封面｜给智能体建立秩序：一个月为 Android 合并 6,806 个 PR](https://grok.com/grok-marketing-site/images/news-covers/grok/how-we-built-grok-android-6db5f9b5.png)
 

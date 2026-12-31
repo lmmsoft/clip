@@ -18,9 +18,9 @@ extra:
 
 需要结合当下重新评估的内容包括：论文面向 Google 2003 年前后的内部工作负载与硬件条件（100 Mbps 以太网、双 1.4 GHz PIII 处理器、80 GB 5400 rpm 磁盘、单主服务器内存可容纳全部元数据），其微基准与集群实测数字不能直接外推到今天的 NVMe、25/100 Gbps 网络、云对象存储或存算分离架构；论文中的单主服务器、无客户端数据缓存、以复制而非纠删码为主等选择，也都建立在当时的性价比与负载假设之上。论文里的工程经验（例如「故障是常态」「为追加优化」「用简单方案换取可靠性」）比具体参数更值得迁移，但参数本身应重新测量。
 
-**出处**　19th ACM Symposium on Operating Systems Principles（SOSP 2003），2003 年 10 月 19–22 日，美国纽约州 Bolton Landing；作者 Sanjay Ghemawat、Howard Gobioff、Shun-Tak Leung（Google）；原文为 PDF，含图 1–图 3、表 1–表 6。本文为全文中文翻译，覆盖原文全部章节、脚注与图注；原文为 PDF，无独立封面图，图 N 见原文 PDF 对应页码，图内文字保留英文并附中文说明。
+**出处：** 19th ACM Symposium on Operating Systems Principles（SOSP 2003），2003 年 10 月 19–22 日，美国纽约州 Bolton Landing；作者 Sanjay Ghemawat、Howard Gobioff、Shun-Tak Leung（Google）；原文为 PDF，含图 1–图 3、表 1–表 6。本文为全文中文翻译，覆盖原文全部章节、脚注与图注；原文为 PDF，无独立封面图，图 N 见原文 PDF 对应页码，图内文字保留英文并附中文说明。
 
-[论文页](https://research.google/pubs/the-google-file-system/) ｜ [原文 PDF](https://storage.googleapis.com/gweb-research2023-media/pubtools/4446.pdf)
+原文链接：[论文页](https://research.google/pubs/the-google-file-system/) ｜ [原文 PDF](https://storage.googleapis.com/gweb-research2023-media/pubtools/4446.pdf)
 
 # Google 文件系统
 

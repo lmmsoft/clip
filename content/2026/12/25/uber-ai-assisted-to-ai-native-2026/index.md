@@ -16,7 +16,7 @@ extra:
 
 **高度相关。** 这是 Uber 高级副总裁兼首席技术官对 2026 年公司内部 AI 转型的年度回顾，直接覆盖 AI 研发效能的核心议题：agentic coding 的大规模采用、从 tokenmaxxing 转向工程效率（AI 预算与单次会话成本）、90% 以上 PR 由本地或云端智能体贡献的软件工厂、智能体的安全治理（ADR）、Agent Skills 的沉淀与复用、以及业务与全员构建的延伸。文中的数字——9.6 倍周活跃用户、30 倍周智能体请求、单会话成本降 52%、7,000+ 技能与每月 130 万+ 次调用、3.4 万+ 内部应用等——均为 Uber 自述的实践数据，本文未逐项核验；这些数据只适用于 Uber 的组织规模与工程体系，迁移到其他组织时需要重新测量。
 
-**出处**　X（Twitter）长文（X Article），作者 Praveen Neppalli（[@praveenTweets](https://x.com/praveenTweets)，Uber 高级副总裁兼首席技术官），2026 年 12 月 23 日 18:27 UTC（香港时间 12 月 24 日凌晨）随推文发布；正文不含内嵌图片，仅有封面信息图 1 张，图内文字为英文。原文为英文，以下为全文中文翻译，保留原文全部章节、段落与链接。
+**出处：** X（Twitter）长文（X Article），作者 Praveen Neppalli（[@praveenTweets](https://x.com/praveenTweets)，Uber 高级副总裁兼首席技术官），2026 年 12 月 23 日 18:27 UTC（香港时间 12 月 24 日凌晨）随推文发布；正文不含内嵌图片，仅有封面信息图 1 张，图内文字为英文。原文为英文，以下为全文中文翻译，保留原文全部章节、段落与链接。
 
 原文链接：[From AI-Assisted to an AI-Native Company: Uber’s 2026 Journey](https://x.com/i/article/2135803169859121153)
 

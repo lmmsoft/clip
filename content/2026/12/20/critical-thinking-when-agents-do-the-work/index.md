@@ -18,9 +18,9 @@ extra:
 
 需要重新测量的是文中引用的研究和组织数据：例如沃顿关于认知投降的实验、Anthropic 内部关于「监督悖论」的观察，以及作者的「编排税」「意图债」「校准练习」等概念在你自己团队中的适用程度。这些来自作者个人经验和外部公开材料，迁移时应结合团队代码库、评审流程与模型版本重新评估。
 
-**出处**　X（Twitter）长文，作者 Addy Osmani，2026 年 11 月 3 日（香港时间）。本文为全文中文翻译，覆盖原文全部章节、列表与图注；含封面与图 1，图片均引用原文托管地址，图内文字保留英文。
+**出处：** X（Twitter）长文，作者 Addy Osmani，2026 年 11 月 3 日（香港时间）。本文为全文中文翻译，覆盖原文全部章节、列表与图注；含封面与图 1，图片均引用原文托管地址，图内文字保留英文。
 
-[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)
+原文链接：[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)
 
 ![封面｜当 Agent 替你干活时，如何保持批判性思考](https://pbs.twimg.com/media/HV7huCLbAAAiKaV.jpg)
 

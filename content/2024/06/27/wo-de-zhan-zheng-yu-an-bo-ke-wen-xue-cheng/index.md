@@ -14,6 +14,10 @@ extra:
 
 ---
 
+**出处：** blog.wenxuecity.com；原文标题《我的战争预案 - 博客 | 文学城》（原文语言：zh-CN）。
+
+原文链接：[我的战争预案 - 博客 | 文学城](https://blog.wenxuecity.com/myblog/23244/202304/26917.html)
+
 **我的战争预案**
 
 by Bayfamily

@@ -16,9 +16,9 @@ extra:
 
 **高度相关。** 这篇长文梳理了 Netflix 在「不替换开发者自选 Agent 工具」的前提下，如何为 AI Agent 加上隔离、观测和策略控制：用操作系统原生沙箱包住 Agent 进程，在沙箱外通过中间人代理管控流量，并把策略归属从各团队收归平台。对研发效能团队来说，它最有价值的经验是两条反直觉的教训——让业务负责人逐个审批 Agent 网络访问会把策略变成不断膨胀的允许名单；命令级提权策略也会因 Agent 使用不稳定而失效。文中关于 Claude Sandbox、bubblewrap、seatbelt 和 Netflix 内部认证授权、认证系统的做法，属于 Netflix 自身基础设施与组织环境，迁移到其他公司时需要重新评估和验证。
 
-**出处**　X（Twitter）长文，作者 meng shao（@shao__meng），2026 年 12 月 15 日发布。原文为中文，内容是对 Netflix Technology Blog 文章《Isolating, observing and controlling AI agents》的整理；文内 2 张配图均引用原文托管地址，图内文字保留英文原貌。
+**出处：** X（Twitter）长文，作者 meng shao（@shao__meng），2026 年 12 月 15 日发布。原文为中文，内容是对 Netflix Technology Blog 文章《Isolating, observing and controlling AI agents》的整理；文内 2 张配图均引用原文托管地址，图内文字保留英文原貌。
 
-[原文推文](https://x.com/shao__meng/status/2132654800026398936) · [作者主页](https://x.com/shao__meng)
+原文链接：[原文推文](https://x.com/shao__meng/status/2132654800026398936) · [作者主页](https://x.com/shao__meng)
 
 ![封面｜Netflix 如何隔离、观测并控制 AI Agent：给 Agent 套上 Sandbox，又不拖慢开发者](https://pbs.twimg.com/media/HZi2N0ma8AADCSX.jpg)
 

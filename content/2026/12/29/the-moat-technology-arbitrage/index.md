@@ -16,9 +16,9 @@ extra:
 
 **高度相关。** 本文是 RisingWave 创始人 Yingjun Wu 的一篇观点短文，讨论 AI 正在消灭软件行业里几乎一切形式的“技术套利”，并重塑商业模式与分工。与 AI 研发效能的连接点很直接：作者从“用 Claude Code 自建 Slack / Notion / Linear”“12 人团队下午就能交付定制集成”“客户自建成本从 1 万美元降到 1000 甚至 10 美元”这些现象出发，论证软件开发与定制的边际成本下降会同时冲击 SaaS 定价、按席位收费和巨头规模优势；对研发效能团队来说，这意味着衡量效能的标准要从“交付了多少功能”转向“交付的东西在客户那里是否仍然稀缺”。文中几乎所有数字（$100→$1、$200 报价、$10,000→$1,000→$10、1 亿美元研发费）都是作者的举例与推演，而非公开测量数据，属于作者观点而非已验证事实；迁移到具体组织时应结合自身成本结构重新测算。
 
-**出处**　X / Twitter 长文（X Article），作者 Yingjun Wu（@YingjunWu，OpenInteractAI 与 RisingWave Labs 创始人，前 AWS，NUS / CMUDB 博士），2026 年 12 月 27 日发布，英文。本文为全文中文翻译，逐段对应原文全部章节与段落；原文正文无插图，也没有封面图。
+**出处：** X / Twitter 长文（X Article），作者 Yingjun Wu（@YingjunWu，OpenInteractAI 与 RisingWave Labs 创始人，前 AWS，NUS / CMUDB 博士），2026 年 12 月 27 日发布，英文。本文为全文中文翻译，逐段对应原文全部章节与段落；原文正文无插图，也没有封面图。
 
-[The Moat](https://x.com/yingjunwu/status/2137258967911071756)
+原文链接：[The Moat](https://x.com/yingjunwu/status/2137258967911071756)
 
 ## TL;DR
 

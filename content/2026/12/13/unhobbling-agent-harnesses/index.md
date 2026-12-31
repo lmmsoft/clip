@@ -16,9 +16,9 @@ extra:
 
 **高度相关。** 这是 Anthropic 官方给出的 harness 反模式清单：过去为了补模型短板而加的验证仪式、逐调用评审、固定流程、强制委派、强化词等结构，在更强的模型上往往只增加成本、不提升效果。文章不只列观点，还用同一个客服工单基准逐项做了对照实验，给出每张工单的成本变化（如验证仪式 +23%、逐调用评审 +89%、强制委派 +55%），并给出可执行的 `prompt-audit` / `harness-audit` 命令。对研发效能团队来说，它提供了一套可迁移的「减法」方法：用评测证明某个结构是否还有必要，再决定删还是留。需要说明的是，所有数字都来自 Anthropic 自己的玩具级 support-desk benchmark 和特定 Claude 模型版本，并非通用结论；迁移到自己的 harness 时，应先用自有评测复测，再照单删改。
 
-**出处**　claude.dev（Anthropic）博客 Playbooks 栏目，作者 Lance Martin（Member of Technical Staff），2026 年 12 月 8 日。本文为全文中文翻译，覆盖原文全部章节、列表、代码块与图注；含图 1–10（其中图 1、4、5、7 为动画视频，图 2、3、6、8、9、10 为静态图表），图片与视频引用原文地址，图内保留英文。
+**出处：** claude.dev（Anthropic）博客 Playbooks 栏目，作者 Lance Martin（Member of Technical Staff），2026 年 12 月 8 日。本文为全文中文翻译，覆盖原文全部章节、列表、代码块与图注；含图 1–10（其中图 1、4、5、7 为动画视频，图 2、3、6、8、9、10 为静态图表），图片与视频引用原文地址，图内保留英文。
 
-[Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/)
+原文链接：[Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/)
 
 ![封面｜claude.dev：给 agent harness 松绑](https://claude.dev/blog/unhobbling-agent-harnesses/og.png)
 

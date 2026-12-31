@@ -16,9 +16,9 @@ extra:
 
 **高度相关。** 这篇是 Multica 官方的端到端 Playbook：把 Kimi K2.6 作为模型、Multica 作为协作层，搭出一个有分工的 agent 工程团队——triage、实现、review、周报各有人，再用 Autopilot 把节奏自动化。对研发效能团队来说，它的价值不在工具本身，而在几个可迁移的组织设计：用 System Prompt 写「岗位说明书」并明确红线、把重复操作抽成 Skill、把定时任务产出当成一等 Issue 以保留审计链、以及坚持合并权留在人手里。文中 17.5k★、员工配置和角色分工都来自 Multica 自己的演示仓库，换到你的代码库需要重新校准。
 
-**出处**　X（Twitter）长文，作者 Multica（@MulticaAI），2026 年 4 月 20 日。本文为全文级中文译述，覆盖原文全部 15 个部分、代码与图示，非逐句对照翻译；封面与图 1–16 引用原文图片与视频封面，图内保留英文。
+**出处：** X（Twitter）长文，作者 Multica（@MulticaAI），2026 年 4 月 20 日。本文为全文级中文译述，覆盖原文全部 15 个部分、代码与图示，非逐句对照翻译；封面与图 1–16 引用原文图片与视频封面，图内保留英文。
 
-[Kimi K2.6 × Multica: Build an Agent Engineering Squad in an Afternoon](https://x.com/i/article/2046311913911635968) · [作者发布推文](https://x.com/MulticaAI/status/2046333601302925536)
+原文链接：[Kimi K2.6 × Multica: Build an Agent Engineering Squad in an Afternoon](https://x.com/i/article/2046311913911635968) · [作者发布推文](https://x.com/MulticaAI/status/2046333601302925536)
 
 ![封面｜Kimi K2.6 与 Multica 组合出的 agent 工程团队](https://pbs.twimg.com/media/HGYJUvMbsAAuC-k.jpg)
 

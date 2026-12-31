@@ -18,9 +18,9 @@ extra:
 
 需要重新测量和审慎看待的是文中多组来自特定组织的数据与判断：例如 Duolingo 连胜实验对次 7 日留存的 +14% 提升、Uber Vibe 平台 30,000+ AI 应用的规模与效率、Anthropic 多 Agent 架构在内部评测中 +90.2% 的提升、Claude Code 移除 80%+ 系统提示词后编程评测无明显退化等。这些数字高度依赖各自的产品形态、模型版本与评测基准，迁移到其他团队时必须基于自身业务指标和自有评测集重新验证；同时原帖文末带有推广 Product Faculty 免费入门课的导流性质，学习时建议直接精读各项对应的一手原始文献与工程复盘。
 
-**出处**　英文社群贴文「If you want to be a world-class Product Manager in 2027」（本次输入未附原作者与原帖直链，公开检索未见该贴文独立索引；原帖文末仅附 Product Faculty 免费课程注册入口）。本文依次包含：**英文原文**、**原文中文全译**，以及整理者逐项检索并核验一手资料后补充的 **27 项必学资料详情与原始出处** 和 **12 项核心能力与实战闭环拆解**（后两部分为整理者扩展内容，不属于原文）。
+**出处：** 英文社群贴文「If you want to be a world-class Product Manager in 2027」（本次输入未附原作者与原帖直链，公开检索未见该贴文独立索引；原帖文末仅附 Product Faculty 免费课程注册入口）。本文依次包含：**英文原文**、**原文中文全译**，以及整理者逐项检索并核验一手资料后补充的 **27 项必学资料详情与原始出处** 和 **12 项核心能力与实战闭环拆解**（后两部分为整理者扩展内容，不属于原文）。
 
-[Product Faculty AI PM Foundations 注册入口（原文所附链接）](https://lms.productfaculty.com/signup)
+原文链接：[Product Faculty AI PM Foundations 注册入口（原文所附链接）](https://lms.productfaculty.com/signup)
 
 ## 英文原文
 

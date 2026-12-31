@@ -16,9 +16,9 @@ extra:
 
 **部分相关。** 这是「系统设计五页通」的第二辑，把 API 设计、实时通信、微服务、安全与监控压缩成五张图。对研发效能团队的价值在于它给出一组可以直接落到接口评审和架构评审里的默认判断：REST 优先、分页与幂等、实时方案怎么选、什么时候该拆微服务、认证与授权分开、以及监控要围绕用户能感知的症状报警。文中 429/`Retry-After`、OpenID Connect、四个黄金信号等都属于成熟实践，但具体阈值和方案仍需按自有系统的流量与合规要求重新校准。
 
-**出处**　X（Twitter）图文推文，作者 Vineer（@vineerpasam），2026 年 11 月 29 日（香港时间）发布。原文是 5 张英文信息图（第 1–5 页），本文按原图页码顺序逐页全文翻译，覆盖五页的全部章节、条目与图示文字；图片引用原文托管地址，图内文字保留英文原貌。
+**出处：** X（Twitter）图文推文，作者 Vineer（@vineerpasam），2026 年 11 月 29 日（香港时间）发布。原文是 5 张英文信息图（第 1–5 页），本文按原图页码顺序逐页全文翻译，覆盖五页的全部章节、条目与图示文字；图片引用原文托管地址，图内文字保留英文原貌。
 
-[system design in 5 pages, part 2](https://x.com/vineerpasam/status/2126861105561800727) · [作者主页](https://x.com/vineerpasam)
+原文链接：[system design in 5 pages, part 2](https://x.com/vineerpasam/status/2126861105561800727) · [作者主页](https://x.com/vineerpasam)
 
 ![封面｜REST、gRPC、GraphQL 三种 API 风格的选择](https://pbs.twimg.com/media/HYQgzpkawAA0Q3y?format=jpg&name=large)
 

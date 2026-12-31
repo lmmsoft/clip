@@ -18,9 +18,9 @@ extra:
 
 需要注意：本文是作者基于个人经验与工具实践写成的操作指南，不是对照实验或基准测试；文中提到的工具能力（如 Grok Bot 的角色、记忆、routine 与群聊协作，Claude Code 读取 CLAUDE.md、Codex 读取 AGENTS.md 等）均为作者在 2026 年 12 月初的观察，工具行为可能随版本变化；具体成本（如顶级订阅计划每月约几百美元）、通过率（如 95% 后提前停止）和案例数量（25 个访谈问题、20 个用例、每晚 11 点等）都是作者给的建议值，迁移到自己的团队时需要重新测量。文中提及的具体产品（Hermes Agent、OpenClaw、Grok Bot、Obsidian、IdeaBrowser、LateCheckout 等）仅为作者举例，不代表本文背书或验证。
 
-**出处**　X（Twitter）长文（Article），作者 Greg Isenberg（[@gregisenberg](https://x.com/gregisenberg)，Startup Ideas Podcast 主持人），2026 年 12 月 3 日 17:48 UTC（香港时间 12 月 4 日 01:48）随推文发布。本文为全文中文翻译，覆盖原文全部章节、段落、模板与结尾；含封面与图 1–4，图片均引用原文托管地址，图内文字保留英文。
+**出处：** X（Twitter）长文（Article），作者 Greg Isenberg（[@gregisenberg](https://x.com/gregisenberg)，Startup Ideas Podcast 主持人），2026 年 12 月 3 日 17:48 UTC（香港时间 12 月 4 日 01:48）随推文发布。本文为全文中文翻译，覆盖原文全部章节、段落、模板与结尾；含封面与图 1–4，图片均引用原文托管地址，图内文字保留英文。
 
-[How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)](https://x.com/i/article/2128540039353139200)
+原文链接：[How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)](https://x.com/i/article/2128540039353139200)
 
 ![封面｜插画：一个人的头顶像打开的文件柜，里面整齐装着 AGENTS.md、me.md、voice.md、taste.md、SKILL.md 与 evals/ 等文件](https://pbs.twimg.com/media/HYodiixXkAAIgGf.jpg)
 

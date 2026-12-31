@@ -16,9 +16,9 @@ extra:
 
 **部分相关。** 这是一篇面向整个 AI 行业的年度预测随笔，重点是判断趋势而不是给出可直接落地的研发流程；但对 AI 研发效能团队来说有几处直接相关：智能体团队（agentic swarms）如何改变组织结构与规模、企业内部为智能体设置护栏的治理需求、弱形式 RSI 与能力突变的含义，以及从路线图转向 evals 的组织建议。文中的数字（例如 OpenAI 约 10,000 个智能体并行研究 Navier–Stokes、Claude Opus 4.5 的发布时间、各实验室的营收曲线等）均为作者个人观察或引用他人图表，并非经过独立复核的基准，迁移或引用时需要回到原始来源重新核实。
 
-**出处**　X（Twitter）长文，作者 Elad Gil，2026 年 12 月 17 日（UTC，香港时间为 12 月 18 日凌晨）在 X 以 Article 形式发布。本文为全文中文翻译，覆盖原文全部章节、段落与列表；含封面与图 1–12，图片均引用原文托管地址，图内文字保留英文。
+**出处：** X（Twitter）长文，作者 Elad Gil，2026 年 12 月 17 日（UTC，香港时间为 12 月 18 日凌晨）在 X 以 Article 形式发布。本文为全文中文翻译，覆盖原文全部章节、段落与列表；含封面与图 1–12，图片均引用原文托管地址，图内文字保留英文。
 
-[AI 10X acceleration in 2027](https://x.com/eladgil/status/2133665154470683001)
+原文链接：[AI 10X acceleration in 2027](https://x.com/eladgil/status/2133665154470683001)
 
 ![封面｜AI 10X acceleration in 2027](https://pbs.twimg.com/media/HZxNAuKaMAAj64X.jpg)
 

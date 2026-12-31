@@ -16,9 +16,9 @@ extra:
 
 **高度相关。** 这篇文章没有停在「把 issue 丢给 agent」这一步，而是给出一条渐进路线：从最朴素的 backlog 自动化出发，逐层加上人工判断（triage 与规格撰写）、让 agent 自己用 computer use 验证、再给 PR 做合并风险评估，最后得到一个团队愿意认真 review 其 PR 的软件工厂。对 AI 研发效能团队来说，它的可迁移之处在于把「结构化工作流 + 人工闸门 + 验证」当成可编码的工程产物：YAML blueprint、Markdown skill、PR 里的 visual proof 和风险评级，都能搬到任意 agent 栈里。文中具体数字（例如单个小修复的成本低于一美元）来自 Warp 的内部示例和一个演示应用，迁移到别的组织必须重新测量。
 
-**出处**　X（Twitter）长文，作者 Ben Holmes（Warp），2026 年 11 月 24 日。本文为全文级中文译述，覆盖原文全部章节、论点、数据、代码与图表，非逐句对照翻译；封面与图 1–7 引用原文图片与视频封面，图内保留英文。
+**出处：** X（Twitter）长文，作者 Ben Holmes（Warp），2026 年 11 月 24 日。本文为全文级中文译述，覆盖原文全部章节、论点、数据、代码与图表，非逐句对照翻译；封面与图 1–7 引用原文图片与视频封面，图内保留英文。
 
-[How to build a software factory you'll actually use](https://x.com/i/article/2125313266192887808) · [作者发布推文](https://x.com/bholmesdev/status/2125351601431089418)
+原文链接：[How to build a software factory you'll actually use](https://x.com/i/article/2125313266192887808) · [作者发布推文](https://x.com/bholmesdev/status/2125351601431089418)
 
 ![封面｜软件工厂的构成示意](https://pbs.twimg.com/media/HX7BKEsXYAAPOjd.jpg)
 

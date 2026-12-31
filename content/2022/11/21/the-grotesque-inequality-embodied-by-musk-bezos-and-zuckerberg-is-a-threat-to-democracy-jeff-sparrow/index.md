@@ -12,6 +12,10 @@ extra:
   original_lang: en
 ---
 
+**出处：** www.theguardian.com，作者：Jeff Sparrow；原文标题《马斯克、贝索斯和扎克伯格所体现的荒诞不平等是对民主的威胁》（原文语言：en）。
+
+原文链接：[马斯克、贝索斯和扎克伯格所体现的荒诞不平等是对民主的威胁](https://www.theguardian.com/commentisfree/2022/nov/18/the-grotesque-inequality-embodied-by-musk-bezos-and-zuckerberg-is-a-threat-to-democracy)
+
 The higher the monkey climbs, the more he exposes his backside.
 
 猴子爬得越高，屁股就越露。

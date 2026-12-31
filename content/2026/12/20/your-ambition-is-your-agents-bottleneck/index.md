@@ -18,9 +18,9 @@ extra:
 
 需要重新测量的是文中引用的组织数据与具体数字：例如亚马逊测试的变更中「一半以上没有推动目标指标」、Booking.com「同时运行一千多个测试」、1985 年 Intel 转型的决策故事、帝国大厦约十三个月建成，以及「除以 30」「10–100 倍野心」等启发式建议。这些来自作者个人经验、他人公开叙述或特定组织的历史材料，迁移到其他团队时应按自身代码库、流量、验证设施与模型重新测量和校准。
 
-**出处**　X（Twitter）长文，作者 Addy Osmani，2026 年 12 月 2 日（原文 UTC 时间 2026-12-02T07:19:48Z）。本文为全文中文翻译，覆盖原文全部章节、段落、列表与图片；含封面与图 1–18，图内文字保留英文，图片均引用原文托管地址。
+**出处：** X（Twitter）长文，作者 Addy Osmani，2026 年 12 月 2 日（原文 UTC 时间 2026-12-02T07:19:48Z）。本文为全文中文翻译，覆盖原文全部章节、段落、列表与图片；含封面与图 1–18，图内文字保留英文，图片均引用原文托管地址。
 
-[Your Ambition is your Agent's Bottleneck.](https://x.com/addyosmani/status/2128026328871952420)
+原文链接：[Your Ambition is your Agent's Bottleneck.](https://x.com/addyosmani/status/2128026328871952420)
 
 ![封面｜你的野心就是你 Agent 的瓶颈：2x、5x、10x、100x，每个零都是一个新瓶颈](https://pbs.twimg.com/media/HYghARTagAAW8ET.jpg)
 

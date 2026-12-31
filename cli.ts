@@ -396,30 +396,10 @@ async function main() {
     const allFiles: string[] = [];
     let allPosts: Post[] = [];
     for (const chapter of chapters) {
+      // The original link and source metadata are part of each entry's opening
+      // metadata block (see AGENTS.md); do not inject 原文链接 at the top or bottom.
       let markdownContent = `# ${chapter.title}\n\n`;
-      // if title is not the same as original title
-      if (chapter.frontMatter) {
-        const title = chapter.frontMatter.title;
-        const extra = chapter.frontMatter.extra;
-        if (title && extra && extra.original_title) {
-          // is same
-          if (title !== extra.original_title) {
-            // markdownContent += `原文标题：**${extra.original_title}**\n\n`;
-            markdownContent += `\n\n原文链接：<a target = "blank" href="${extra.source}"> ${extra.source} </a>\n\n`;
-
-          }
-        }
-      }
-
       markdownContent += chapter.content;
-
-      // add original url
-      if (chapter.frontMatter) {
-        const extra = chapter.frontMatter.extra;
-        if (extra && extra.source) {
-          markdownContent += `\n\n原文链接：[${extra.source}](${extra.source})`;
-        }
-      }
       targetMarkdownFiles[chapter.relativePath] = markdownContent;
       if (!allFiles.includes(chapter.relativePath)) {
         allFiles.push(chapter.relativePath);

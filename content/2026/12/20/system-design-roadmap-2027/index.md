@@ -16,7 +16,9 @@ extra:
 
 **部分相关。** 这是一份从网络基础一路排到 AI 系统设计的系统设计学习路线图。Stage 1–10 与 14–15 覆盖后端、分布式、云原生、可靠性和安全等通用工程基础；Stage 11–13 直接对应 LLM 服务、RAG 与 AI Agent 架构，和今天构建 AI 研发工具、模型网关与 Agent 平台所需的知识高度重合。对个人学习来说，它的价值在于给出一个从基础到 AI 系统的顺序参照；但它本身只是一份名词清单，没有给出每个主题的学习深度、练习项目和验收标准，需要配合项目实践和更系统的资料使用。
 
-**出处**　X 账号 @e_opore 发布的英文路线图贴文「SYSTEM DESIGN ROADMAP 2027」（原文使用数学粗体 Unicode 字符排版）。本文上半部分是原文的中文翻译；下半部分「技术名词核心概括」是整理者按原文顺序补充的学习概要，并非原文内容。本次输入未附带该贴文的直接链接，这里用作者主页作为来源：[https://x.com/e_opore](https://x.com/e_opore)；文中推荐的电子书链接 `codewithdhanian.gumroad.com/l/ffygqt` 的有效性与内容未验证。
+**出处：** X 账号 @e_opore 发布的英文路线图贴文「SYSTEM DESIGN ROADMAP 2027」（原文使用数学粗体 Unicode 字符排版）。本文上半部分是原文的中文翻译；下半部分「技术名词核心概括」是整理者按原文顺序补充的学习概要，并非原文内容。本次输入未附带该贴文的直接链接，这里用作者主页作为来源：[https://x.com/e_opore](https://x.com/e_opore)；文中推荐的电子书链接 `codewithdhanian.gumroad.com/l/ffygqt` 的有效性与内容未验证。
+
+原文链接：[@e_opore 的 X 主页](https://x.com/e_opore)
 
 ## 原文中文翻译
 

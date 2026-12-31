@@ -16,9 +16,9 @@ extra:
 
 **高度相关。** 这篇文章把「模型好不好」和「harness 好不好」明确拆开，并给出一套可直接落地的四层结构：上下文管理、确定性护栏、语义与多模态评审、对 harness 自身的评测打分。对研发效能团队来说，它的价值不在于某个具体工具，而在于几个可迁移的判断：harness 决定 agent 在生产中的可靠性；让生成代码的模型自己判定「已经做完」会产生作者偏差；失败测试应当回灌进循环而不是终止运行；每次改 harness 都要用宏观基准和行为评测证明没有静默回归。文中「不错的模型配出色的 harness 胜过出色的模型配糟糕的 harness」属于作者的经验判断，没有给出可复现的量化数据，迁移到自己的代码库时需要重新测量。
 
-**出处**　X（Twitter）长文，Google Cloud Tech（@googlecloudtech），作者 Logan Hennessy 与 Smitha Kolan（均为 Google Cloud 开发者关系高级工程师），2026 年 12 月 8 日（香港时间）。本文为全文中文翻译，覆盖原文全部章节、列表与图注；含 1 段介绍视频与图 1–4，图片引用原文地址，图内保留英文。
+**出处：** X（Twitter）长文，Google Cloud Tech（@googlecloudtech），作者 Logan Hennessy 与 Smitha Kolan（均为 Google Cloud 开发者关系高级工程师），2026 年 12 月 8 日（香港时间）。本文为全文中文翻译，覆盖原文全部章节、列表与图注；含 1 段介绍视频与图 1–4，图片引用原文地址，图内保留英文。
 
-[How Google engineers build production AI agent loops](https://x.com/googlecloudtech/status/2129999268446400616)
+原文链接：[How Google engineers build production AI agent loops](https://x.com/googlecloudtech/status/2129999268446400616)
 
 ![封面｜Google Cloud：Google 工程师如何构建生产级 AI agent 循环](https://pbs.twimg.com/media/HY9HBmgWoAAEHb8.jpg)
 

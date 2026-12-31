@@ -18,9 +18,9 @@ extra:
 
 需要结合当下重新评估的是：论文的参照系是 1978 年的 ARPANET 和没有 GPS、原子钟的计算机，物理时钟定理中的误差界是在 μ + ξ ≪ τ 等假设下得出的理论界；今天的 NTP/PTP、GPS 与原子钟、TrueTime 已经把物理时钟精度推进了许多，但时钟漂移/回拨与网络延迟不可忽略的问题在云环境和分布式训练中依然真实存在。此外，文中的互斥算法要求所有进程参与，任一进程失效就可能导致整个系统停摆，这显然不足以满足现代容错系统；Lamport 本人也在文中指出失效问题超出本文范围。因此，读这篇论文应取其偏序与逻辑时钟的思想与建模方式，而不是照搬其中的同步协议与物理时钟上界。
 
-**出处**　*Communications of the ACM*，第 21 卷第 7 期，第 558–565 页，1978 年 7 月。作者 Leslie Lamport（Massachusetts Computer Associates, Inc.）。原文为 PDF，无独立封面图，含图 1–3。本文为全文中文翻译，覆盖原文全部章节、脚注与图注；原文为 PDF，无独立封面图，图 N 见原文 PDF 对应页码，图内文字保留英文并附中文说明。
+**出处：** *Communications of the ACM*，第 21 卷第 7 期，第 558–565 页，1978 年 7 月。作者 Leslie Lamport（Massachusetts Computer Associates, Inc.）。原文为 PDF，无独立封面图，含图 1–3。本文为全文中文翻译，覆盖原文全部章节、脚注与图注；原文为 PDF，无独立封面图，图 N 见原文 PDF 对应页码，图内文字保留英文并附中文说明。
 
-[Time, Clocks, and the Ordering of Events in a Distributed System](https://lamport.azurewebsites.net/pubs/time-clocks.pdf)
+原文链接：[Time, Clocks, and the Ordering of Events in a Distributed System](https://lamport.azurewebsites.net/pubs/time-clocks.pdf)
 
 ---
 

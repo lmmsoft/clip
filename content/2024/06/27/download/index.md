@@ -12,6 +12,10 @@ extra:
   original_lang: 
 ---
 
+**出处：** mp.weixin.qq.com，作者：苏生不惑；原文标题《一键下载公众号所有文章，导出文件支持PDF，HTML，Markdown，Excel，chm等格式》。
+
+原文链接：[一键下载公众号所有文章，导出文件支持PDF，HTML，Markdown，Excel，chm等格式](https://mp.weixin.qq.com/s?__biz=MzIyMjg2ODExMA==&mid=2247486362&idx=1&sn=b7394f006f7c9b3bf63c78aa79108aec&scene=21#wechat_redirect)
+
 > 苏生不惑第167 篇原创文章，将本公众号设为`星标`，第一时间看最新文章。
 
 关于备份之前写过以下文章：  

@@ -16,9 +16,9 @@ extra:
 
 **高度相关。** 这是《在 Uber 规模上高效运营软件工厂》的续篇：前文讲怎么把智能体的单位成本降下来，本文讲支撑这件事的组织机制——用 skill 沉淀工作流，用遥测和 eval 度量质量与成本，让智能体自己提交缺陷报告形成改进闭环。另有[中文译述版](/2026/11/24/uber-agent-skills-evals/index.html)可对照阅读。
 
-**出处与授权**　原文：Uber Engineering，Andrew Mager、Jason Varbedain、Uday Kiran Medisetty，2026 年 11 月 23 日。本页为经权利人授权发布的全文中文翻译（授权由译者于 2026 年 11 月 24 日确认），非官方译本，版权归原文权利人所有。封面与图 1–16 引用 Uber 原图，图内保留英文。
+**出处与授权：** 原文：Uber Engineering，Andrew Mager、Jason Varbedain、Uday Kiran Medisetty，2026 年 11 月 23 日。本页为经权利人授权发布的全文中文翻译（授权由译者于 2026 年 11 月 24 日确认），非官方译本，版权归原文权利人所有。封面与图 1–16 引用 Uber 原图，图内保留英文。
 
-[Uber 英文原文](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/) · [中文译述版](/2026/11/24/uber-agent-skills-evals/index.html)
+原文链接：[Uber 英文原文](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/) · [中文译述版](/2026/11/24/uber-agent-skills-evals/index.html)
 
 ![封面：Uber Engineering 的智能体技能工作流——构建、运行、度量、评估、改进，并有反馈和指标回传](https://tb-static.uber.com/prod/udam-assets/b29beefb-8911-453c-9ba8-48a35e635241.png)
 
