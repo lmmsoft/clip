@@ -23,7 +23,7 @@ extra:
 
 - [五哥的2026：受伤也幸福的一年](https://mp.weixin.qq.com/s/{Qgew8mrGfD3-nN3Y0eWWHg})
 
-![封面｜水彩插画：一对父女坐在湖边野餐垫上眺望极光与雪山，旁边放着网球拍、网球、保温杯、摊开的本子和橘子](https://mmbiz.qpic.cn/mmbiz_jpg/Y5eS1sVFQzsziafy7LGcX7M2nsCibJQDLzwY93qAWRr1DcgsSUYGhcTKLfqI1KjZsIBk3rjicUC33OqjA2A00icvTWRNpcvfLMvFRJ9leAln8j0/0?wx_fmt=jpeg)
+![封面｜水彩插画：一对父女坐在湖边野餐垫上眺望极光与雪山，旁边放着网球拍、网球、保温杯、摊开的本子和橘子](../../../../wechat-images/wuge-2026-year-review/cover.jpg)
 
 2026年就要结束了，若是回到2026年开年，问当时的我：你感觉你的2026会如何？
 
@@ -39,7 +39,7 @@ extra:
 
 解锁了很多人生第一次，比如看世界冠军打网球比赛、看极光等等，美妙的回忆。
 
-![图 1｜水彩插画：夜幕下的极光与湖面，三人站在湖边远眺](https://mmbiz.qpic.cn/mmbiz_png/Y5eS1sVFQztfQTM1zTlkF0Ua440jvUzIPerARCuAyk4W0cu0gW0tib71eQ8zENbnYscm8whEz7Jay70wUPXuWeALKPGF0gFvGKZKicGzjcYJc/640?wx_fmt=png&from=appmsg)
+![图 1｜水彩插画：夜幕下的极光与湖面，三人站在湖边远眺](../../../../wechat-images/wuge-2026-year-review/01.png)
 
 过年待在老家时间比较长，期间爷爷过世了，送别了疼爱我的爷爷。
 
@@ -49,7 +49,7 @@ extra:
 
 在这场比赛中，我们还算取得了不错的成绩，可惜在最后接球的时候，身体摔倒了，导致右脚踝骨折，直接开启休息模式。
 
-![图 2｜水彩插画：清晨阳光下的网球场，长椅上靠着一支网球拍，地上散落三颗网球](https://mmbiz.qpic.cn/mmbiz_png/Y5eS1sVFQzs8MXpJ4BwjOr0MjLiaUzQIUgdV3zOMbdZOfJGd6ccROiaBmBePRpbicMUVmJk2VpTwYOY6GeNLFZliajRQNaGQV3DFbzmXeDyJxmA/640?wx_fmt=png&from=appmsg)
+![图 2｜水彩插画：清晨阳光下的网球场，长椅上靠着一支网球拍，地上散落三颗网球](../../../../wechat-images/wuge-2026-year-review/02.png)
 
 到今天为止，每天走一万步是没问题了，不过在剧烈运动上，还是不太行，温和运动没什么问题。
 
@@ -75,7 +75,7 @@ extra:
 
 正确的废话谁都会说，改起来做起来可真难啊。
 
-![图 3｜水彩插画：窗边木桌上摊开的空白笔记本与钢笔，旁边一杯热茶，窗外是远山与日出](https://mmbiz.qpic.cn/sz_mmbiz_png/Y5eS1sVFQzt1hn1KgbvocRm0CvJoqs9Ubo0PwkdAN4XGHTruVpe6B9jP2jqorMd71QY7zkbkYic3ArEzWcmQ0UwCj4EicCRvY5bicqtdMibJNjc/640?wx_fmt=png&from=appmsg)
+![图 3｜水彩插画：窗边木桌上摊开的空白笔记本与钢笔，旁边一杯热茶，窗外是远山与日出](../../../../wechat-images/wuge-2026-year-review/03.png)
 
 女儿今年上幼儿园，从一开始的新奇到不想去，再到现在每日接送，在幼儿园结交到了好朋友，也会每天分享在幼儿园发生的事，一天一天的变化真大。
 
@@ -83,7 +83,7 @@ extra:
 
 带着女儿去了南京和一一姐姐（风摇女儿）和桃桃妹妹（彤彤庄总女儿）一起玩，也是超级开心，这些纯粹的快乐能传染给大人，很有趣。
 
-![图 4｜水彩插画：父亲牵着女儿的手走在林荫小路上，女儿举着一张画有彩虹的画](https://mmbiz.qpic.cn/sz_mmbiz_png/Y5eS1sVFQzsYLKxtAGIN4dc9ic4Io3U725hDHnDR7YJtodiau8micZQBw6MNRjbAaNvDxnxKg2SrT8KPXtxZXmoSgibZ1vTS807O7EmXX4LUU9s/640?wx_fmt=png&from=appmsg)
+![图 4｜水彩插画：父亲牵着女儿的手走在林荫小路上，女儿举着一张画有彩虹的画](../../../../wechat-images/wuge-2026-year-review/04.png)
 
 **其实能健健康康、平平安安度过这一年，就已经很成功了。**
 
@@ -93,6 +93,6 @@ extra:
 
 感谢万里、风摇、Chad、Beyond、何院、漆姐、康总、鹏哥、徐少、Greta、鱼姐、胡公子、廖总、彤彤、庄总、Tuss、春哥、兽医、秋兴、胡总、金马、一二哥、李凤、夏总、卢总、紫菜、图图、斌哥、冬哥、小鑫、薛总、P总、老杨、铎哥、DQ、Will、坤哥、赵越、瑞文、裴总、冰棒、英哥、一幕、杰哥、伟哥、振兴、静秋、德毛、双吉、小琴、嘉琪、珍珠等诸多朋友的帮助和照顾，认识你们真好啊！
 
-![图 5｜水彩插画：冬日窗边的圆桌上放着三杯冒着热气的茶，窗外是雪景与晚霞](https://mmbiz.qpic.cn/sz_mmbiz_png/Y5eS1sVFQzvczFYibBZTQe1tfzIO8ATAIWd7lNPPPcIrRn5IAiczYUwQbJ6ja9NBRKiaJOI3FAtrMlvTt85lSibZibVUMTdluYKphzhrsYnf1Z6I/640?wx_fmt=png&from=appmsg)
+![图 5｜水彩插画：冬日窗边的圆桌上放着三杯冒着热气的茶，窗外是雪景与晚霞](../../../../wechat-images/wuge-2026-year-review/05.png)
 
 祝愿2027年大家顺顺利利、平平安安、好运不断！

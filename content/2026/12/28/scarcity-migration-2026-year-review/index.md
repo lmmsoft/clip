@@ -22,7 +22,7 @@ extra:
 
 - [2026 年度总结：稀缺性迁移](https://mp.weixin.qq.com/s/KF9S2YYhNbtMQjW7mxK50Q)
 
-![封面｜插画：书桌前的人与两个小机器人；天平一端是代码积木，另一端是指南针、靶心与大脑；远处一人走向岔路口](https://mmbiz.qpic.cn/sz_mmbiz_jpg/8EGPLjlFPVJaCJYEV2pFICnkewlefyuQecrjlDk8pWEbLMqq8YGMusmujL9oia2Fq67fpjIbiavVF31PGCRkxg7BGrkmSGWhZI4XLzztQyr6w/0?wx_fmt=jpeg)
+![封面｜插画：书桌前的人与两个小机器人；天平一端是代码积木，另一端是指南针、靶心与大脑；远处一人走向岔路口](../../../../wechat-images/scarcity-migration-2026-year-review/cover.jpg)
 
 今年，家里的几台 Mac 陆续变成了 Agent 的 Worker。睡前安排一些任务，第二天起来看看 PR，似乎已经成了一种新的工作方式。过去没时间实现的想法，如今都可以交给自动化。只是代码多了，PR 多了，等待确认的事情也多了，问题变成了：到底该做什么。
 
@@ -48,7 +48,7 @@ extra:
 
 年底又开始折腾 Memora（[https://github.com/phodal/memora](https://github.com/phodal/memora)）:
 
-![图 1｜Memora 项目页面截图：介绍本地上下文检索与 token 预算，并演示查询项目规则](https://mmbiz.qpic.cn/mmbiz_png/8EGPLjlFPVKtnkxU0xMXx0oSxHjEyoibsPtJiapnWsZNDW3cQbib9Tibdr7JwdWIsYAk6HFDu8gvhRpJZBZDdibicN9fbVHOPfUcGOzRuRP98RGss/640?wx_fmt=png&from=appmsg)
+![图 1｜Memora 项目页面截图：介绍本地上下文检索与 token 预算，并演示查询项目规则](../../../../wechat-images/scarcity-migration-2026-year-review/01.png)
 
 起初关注的是如何找到相关代码，后来问题变成了：当时为什么这样设计？哪些方案试过了？哪些结论已经不再适用？换一个 Agent，或者开启新的会话，这些理解能不能接着用？只保存更多对话还不够，AI 沉淀下来的经验也需要筛选、验证和修正。这是我想继续探索的事情，当然，也相当费 token。
 
@@ -58,7 +58,7 @@ extra:
 
 从 Qoder 离职之后，我还开了一个新坑：Pero ([https://github.com/phodal/pero](https://github.com/phodal/pero))，尝试探索科研工作流。
 
-![图 2｜Pero 目标流程图：从提出研究问题、明确任务契约、执行、记录到复核，底部为项目记忆](https://mmbiz.qpic.cn/sz_mmbiz_png/8EGPLjlFPVKibDEZvU5iauefY2Wcnia4iaFAfj74BVl8IdDJXzzgXiaX92LJnT3algAMRYGNm74YVvPyX44pAJ1saEbuJPlt6WGPyKicaD2BnoTrY/640?wx_fmt=png&from=appmsg)
+![图 2｜Pero 目标流程图：从提出研究问题、明确任务契约、执行、记录到复核，底部为项目记忆](../../../../wechat-images/scarcity-migration-2026-year-review/02.png)
 
 过去几年，大部分业余时间都花在了 AI Coding 上，今年开始接触 AI for Science：从论文、实验复现，到前同事推荐的虚拟细胞、单细胞分析，再到材料科学、分子模拟。
 
@@ -80,7 +80,7 @@ extra:
 
 最近也尝试用 Three.js 做动画（详细见： [https://huanghu.ink/](https://huanghu.ink/) ），让软件成为创作其他东西的工具。
 
-![图 3｜「东坡行记」页面截图：苏轼行迹地图，左侧为眉山站介绍与时间轴](https://mmbiz.qpic.cn/mmbiz_png/8EGPLjlFPVJVvGUoDPnesbQ3XmLFHCOlwQoOTibyNAR96QCDryjlAVBNBvD2HCPibgD4ZbuoG1OvicknP5cEI6Nu9vxukj3aXibBNkMVwBc3OwM/640?wx_fmt=png&from=appmsg)
+![图 3｜「东坡行记」页面截图：苏轼行迹地图，左侧为眉山站介绍与时间轴](../../../../wechat-images/scarcity-migration-2026-year-review/03.png)
 
 玩法变多了，时间还是那些时间。可以交出去的任务越来越多，把注意力留给什么，仍然得自己决定。
 
