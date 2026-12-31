@@ -1,5 +1,5 @@
 ---
-title: "要在这世间留下痕迹"
+title: "【年终总结】辉哥 | 要在这世间留下痕迹"
 date: 2026-12-31T00:00:00+08:00
 draft: false
 taxonomies:

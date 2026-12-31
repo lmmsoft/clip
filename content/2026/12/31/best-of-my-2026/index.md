@@ -1,5 +1,5 @@
 ---
-title: "Best of My 2026"
+title: "【年终总结】李召麒 | Best of My 2026"
 date: 2026-12-31T00:00:00+08:00
 draft: false
 taxonomies:

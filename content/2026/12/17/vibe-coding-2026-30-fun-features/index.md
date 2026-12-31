@@ -1,5 +1,5 @@
 ---
-title: "2026 年Vibe Coding过的30个有趣功能总结"
+title: "【年终总结】李召麒 | 2026 年Vibe Coding过的30个有趣功能总结"
 date: 2026-12-17T00:00:00+08:00
 draft: false
 taxonomies:

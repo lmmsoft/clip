@@ -1,12 +1,12 @@
 ---
-title: "五哥的2026：受伤也幸福的一年"
+title: "【年终总结】五哥 | 五哥的2026：受伤也幸福的一年"
 date: 2026-12-31T00:00:00+08:00
 draft: false
 taxonomies:
   tags: ["AI 研发效能", "年终总结", "个人总结", "投资", "生活记录"]
   categories: ["年终总结"]
 extra:
-  source: https://mp.weixin.qq.com/s/{Qgew8mrGfD3-nN3Y0eWWHg}
+  source: https://mp.weixin.qq.com/s/Qgew8mrGfD3-nN3Y0eWWHg
   hostname: mp.weixin.qq.com
   author: "五哥"
   original_title: "五哥的2026：受伤也幸福的一年"
@@ -21,7 +21,7 @@ extra:
 
 原文链接：
 
-- [五哥的2026：受伤也幸福的一年](https://mp.weixin.qq.com/s/{Qgew8mrGfD3-nN3Y0eWWHg})
+- [五哥的2026：受伤也幸福的一年](https://mp.weixin.qq.com/s/Qgew8mrGfD3-nN3Y0eWWHg)
 
 ![封面｜水彩插画：一对父女坐在湖边野餐垫上眺望极光与雪山，旁边放着网球拍、网球、保温杯、摊开的本子和橘子](../../../../wechat-images/wuge-2026-year-review/cover.jpg)
 
