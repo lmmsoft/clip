@@ -1,5 +1,5 @@
 ---
-title: "当 Agent 替你干活时，如何保持批判性思考"
+title: "Addy Osmani | 当 Agent 替你干活时，如何保持批判性思考"
 date: 2026-12-20T00:00:00+08:00
 draft: false
 taxonomies:
@@ -42,7 +42,7 @@ extra:
 
 最上层：认知卸载（cognitive offloading），把任务委派给 AI，但仍对结果保有所有权。我整天都在这么做。你也应该这样。中间层：延后（deferral），工具的产出变成了你的新输入，结果不再是待检验的假设。最下层：[认知投降](https://addyosmani.com/blog/cognitive-surrender/)（cognitive surrender）——AI 的输出悄无声息地变成你自己的，你觉得没必要检查它。
 
-认知投降是沃顿商学院的 Steven Shaw 和 Gideon Nave 创造的说法。它完美地描述了我一直看到的现象：随着信任（或懒惰）增加，人们沿着光谱向下滑。这个转变很少被察觉，因为每一步都很渐进，而且看起来都很合理。上一条回答你认真读了，所以下一条你只是略读。再下一条你只扫一眼骨架。然后有人问起其中某一行，你解释不出来，哪怕有 agent 帮忙也说不清。
+认知投降是沃顿商学院的 [Steven Shaw 和 Gideon Nave](https://ssrn.com/abstract_id=6097646) 创造的说法。它完美地描述了我一直看到的现象：随着信任（或懒惰）增加，人们沿着光谱向下滑。这个转变很少被察觉，因为每一步都很渐进，而且看起来都很合理。上一条回答你认真读了，所以下一条你只是略读。再下一条你只扫一眼骨架。然后有人问起其中某一行，你解释不出来，哪怕有 agent 帮忙也说不清。
 
 这就是认知投降。认知债就是这样累积起来的。通常直到你想套用一个关于这个系统的心理模型，却发现它根本不存在时，你才会发现这件事。[Margaret-Anne Storey](https://margaretstorey.com/blog/2026/02/09/cognitive-debt/) 写过它在团队里如何表现为对共同系统理论的理解逐渐被侵蚀。我也写过代码层面的对应物，[理解债](https://addyosmani.com/blog/comprehension-debt/)（comprehension debt，Jeremy Twei 提出的说法）。在当下，它完全不可见。代码库看起来完好无损，测试也都通过。直到你必须修改这个系统，才意识到已经没人理解它了。当你只读了战略文档或规格说明的目录就签字同意，也是同样的情况。
 
