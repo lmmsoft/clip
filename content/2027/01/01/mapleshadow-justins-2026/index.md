@@ -225,11 +225,11 @@ Stay curious. Challenge yourself. Try something new.
 
 ![图 13｜照片：MacBook 机身贴满贴纸，其中四枚是 Vibe Playground 001–004 贴纸，另有 TOWER RECORDS、npm、苹果标志与彩虹苹果、Yosemite、小火龙「命の灯火」、OpenAI 标志等贴纸](https://pbs.twimg.com/media/Ha7s64WboAA6SDd.jpg)
 
-*P.S. 我的 MacBook 上多了四枚贴纸，是我用 AI 做的，每期活动发给大家*
-*001: 第一期*
-*002: Agent Loop*
-*003: 新发现分享*
-*004: How To Be A Great Engineer In The AI Era*
+*P.S. 我的 MacBook 上多了四枚贴纸，是我用 AI 做的，每期活动发给大家*  
+*001: 第一期*  
+*002: Agent Loop*  
+*003: 新发现分享*  
+*004: How To Be A Great Engineer In The AI Era*  
 
 ## 六、Being a Builder
 

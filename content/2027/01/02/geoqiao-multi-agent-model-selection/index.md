@@ -56,7 +56,7 @@ extra:
 
 1. **高低两档吃透性价比甜点区**：日常步骤明确的编码交给甜点区的 **Sol medium**（$1.11/单）高性价比走量；遇到复杂跨库排错或官方设计体系重塑，再请出 **Astra**（$4.44/单）一锤定音。
 
-![图 2｜Worker 选型散点图（文字为中文）：纵轴「一次完成率 / 免返工」，横轴「$/单（越省）」，标注 Worker 成本 n=126。左上「甜点区」为 GPT-6.2 Sol medium（$1.11/单，API $2/$10，3/3 盘活），右上「攻坚区」为 GPT-6.3 Astra（$4.44/单，API $8/$40，3/3 最稳），两者单价相差约 1/4；下方「偏科 / 返工」区为 Gemini Helium（$0.83+/单，仅初筛）与 Gemini 4 Neon（$1.67+/单，返工后 $3.78/轮，0/3 漏图标）](https://pbs.twimg.com/media/Ha9arkWawAAwq2T.jpg)
+![图 2｜Worker 选型散点图（文字为中文）：纵轴「一次完成率 / 免返工」，横轴「$/单（越省）」，标注 Worker 成本 n=126。左上「甜点区」为 GPT-6.2 Sol medium（$1.11/单，API $2/$10，3/3 盘活），右上「攻坚区」为 GPT-6.3 Astra（$4.44/单，API $8/$40，3/3 最稳），Sol medium 单价约为 Astra 的 1/4（图中标注「单价 × 1/4」）；下方「偏科 / 返工」区为 Gemini Helium（$0.83+/单，仅初筛）与 Gemini 4 Neon（$1.67+/单，返工后 $3.78/轮，0/3 漏图标）](https://pbs.twimg.com/media/Ha9arkWawAAwq2T.jpg)
 
 ## 三、Reviewer（审校者）：实力揪错，打回便宜力工返工
 
