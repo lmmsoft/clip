@@ -1,9 +1,10 @@
 ---
-title: "2027 年，你的目标定得太低了"
+title: "【年终总结】Larsen Cundric | 2027 年，你的目标定得太低了"
 date: 2026-12-31T00:00:00+08:00
 draft: false
 taxonomies:
-  tags: ["个人成长", "目标管理", "AI 时代", "工作方式变更", "AI Agent"]
+  tags: ["AI 研发效能", "年终总结", "个人成长", "目标管理", "AI 时代", "工作方式变更", "AI Agent"]
+  categories: ["年终总结"]
 extra:
   source: https://x.com/larsencc/status/2138363665397199235
   hostname: x.com
