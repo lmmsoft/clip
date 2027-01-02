@@ -18,13 +18,13 @@ extra:
 
 对关心 AI 研发效能的人，这篇的信息量集中在「人机界面」这一层：当模型足够好之后，瓶颈从「怎么写」变成「怎么审、怎么判、怎么不被淹没」，而解法不是更好的编辑器，而是把 agent 的输出重新组织成一个个需要你拍板的决定项。需要注意：文中的速度倍数、提交数、代码行数、经费与时间（一列火车「手工要四个月、和 agent 一起一周」）全部是作者自述，**未验证**，也没有对照组或测量方法说明；他对「工程师岗位消失」「大厂工作室都会死」的判断是强烈的个人预测；文中还大量提到他自己的项目与产品（Wyvern 游戏、Guildhall、Beads、Gas City 的 Beads Cloud 托管服务、《Vibe Coding》一书），属于自家推广，阅读时请折扣；文末附有 Beads Cloud 的发布链接。
 
-**出处：** Medium（个人博客平台，steve-yegge.medium.com），作者 Steve Yegge（[@Steve_Yegge](https://x.com/Steve_Yegge)，简介「I've been in the industry for O(40) years and have written O(1M) LOC. I don't think I'll ever write O(another) line again」，前 Amazon / Google 工程师，Gas Town、Beads、《Vibe Coding》作者）；发布于 2027 年 1 月 1 日 18:50:08 UTC（香港时间 2027 年 1 月 2 日 02:50），Medium RSS 的 `pubDate` 为该时间。全文约 7,100 英文词，正文 181 块（154 个文字段落，含图注 + 5 个加粗小标题 + 22 张图）；正文与图注里的 32 条外链全部保留（yegge.ai 的几篇文章、X 帖子、GitHub 上的 Beads、Gas City 的 Beads Cloud 公告、ghosttrack 的玩家来信等）。图片共 22 张，全部外链 `cdn-images-1.medium.com`；原文图 1 与图 12 是同一张「工程师专用魔法门」，按原文位置各保留一次；原文无封面（Medium RSS 未提供头图），故条目直接从正文开始。原文为英文，以下全文翻译为中文，保留原文全部段落、小标题、列表、链接与图片；原文口语、脏话与自嘲语气照译保留。文末的 Beads Cloud 发布段属原文正文（非推广折叠块），照译保留。
+**出处：** Medium（个人博客平台，steve-yegge.medium.com），作者 Steve Yegge（[@Steve_Yegge](https://x.com/Steve_Yegge)，简介「I've been in the industry for O(40) years and have written O(1M) LOC. I don't think I'll ever write O(another) line again」，前 Amazon / Google 工程师，Gas Town、Beads、《Vibe Coding》作者）；发布于 2027 年 1 月 1 日 18:50:08 UTC（香港时间 2027 年 1 月 2 日 02:50），Medium RSS 的 `pubDate` 为该时间。全文约 6,700 英文词，正文 181 块（154 个文字段落，含图注 + 5 个加粗小标题 + 22 张图）；正文与图注里的 10 条外链与 22 个图片地址全部保留（yegge.ai 的几篇文章、X 帖子、GitHub 上的 Beads、Gas City 的 Beads Cloud 公告、ghosttrack 的玩家来信等）。图片共 22 张，全部外链 `cdn-images-1.medium.com`；原文图 1 与图 12 是同一张「工程师专用魔法门」，按原文位置各保留一次；原文无封面（Medium RSS 未提供头图），故条目直接从正文开始。原文为英文，以下全文翻译为中文，保留原文全部段落、小标题、列表、链接与图片；原文口语、脏话与自嘲语气照译保留。文末的 Beads Cloud 发布段属原文正文（非推广折叠块），照译保留。
 
 原文链接：[Meet the Yes-No Machine](https://steve-yegge.medium.com/meet-the-yes-no-machine-62c8fa57ea01) · [作者发布推文](https://x.com/steve_yegge/status/2139072738509877584)
 
 作者配文：Happy New Year! New blog post, all about my new Yes No Machine. New form factor for working with agents. It's only about a week old, but I'm already 10x as productive, measurably, and it's like the simplest thing ever. So I wrote 3000 pages about it. Enjoy!
 
-新年快乐，欢迎来到软件开发的未来！这是一个我用起来很顺手的小玩意儿，我叫它「是-否机器」（Yes-No Machine），简称「是-否机」（Yes No'er）。
+新年快乐，欢迎来到软件开发的未来！这是一个我用起来很顺手的小玩意儿，我叫它「是 / 否机器」（Yes-No Machine），简称「是-否机」（Yes No'er）。
 
 不过咱们别太着急。按 [传统](https://steve-yegge.medium.com/welcome-to-gas-town-4f25ee16dd04)，我得先把你赶走。
 
@@ -74,11 +74,11 @@ extra:
 
 在 AI 之前，我们其实已经看过一遍这部电影了，就是 2010 年代的网红热潮。但那一整波网红浪潮，跟未来五年要来的东西相比，只是一个小小的闪光点。
 
-而他们会用「是-否机器」来做这件事。哦，你以为我忘了？这篇会很长。端起你的咖啡，来跟我一起看「终结的开始」和「开始的终结」。
+而他们会用「是 / 否机器」来做这件事。哦，你以为我忘了？这篇会很长。端起你的咖啡，来跟我一起看「终结的开始」和「开始的终结」。
 
 ## 消失的工厂
 
-这个故事没法线性地讲，否则大概 30 秒就说完了。我们以前写软件；现在我们跟「是-否机器」说话。完。剧终。撒花，上字幕。我可以像老库尔特·冯内古特（Kurt Vonnegut Jr.）那样，用手绘的屁股眼儿把故事注水拉长，那些东西确实够娱乐，但故事本身还是太单薄。
+这个故事没法线性地讲，否则大概 30 秒就说完了。我们以前写软件；现在我们跟「是 / 否机器」说话。完。剧终。撒花，上字幕。我可以像老库尔特·冯内古特（Kurt Vonnegut Jr.）那样，用手绘的屁股眼儿把故事注水拉长，那些东西确实够娱乐，但故事本身还是太单薄。
 
 ![图 4｜黑白手绘涂鸦：冯内古特式的简笔插画，一个星号状的屁股图案，署名 Garry Tan](https://cdn-images-1.medium.com/max/1024/1*7zLZlVMSa1RbFHpYRyvQXQ.jpeg)
 
@@ -154,7 +154,7 @@ Wyvern 的 React Web 客户端，新手火车之旅
 
 ## 一种全新的构建方式
 
-所有这些速度提升，都始于 10 天前我的一个小发现，它带来了代理外壳（agent-harness）形态上的一次突破，我把它叫作「决策机器」（Decision Machine）或「是-否机器」——因为我要是不这么叫，我他妈也不知道还能叫它什么。那个发现就是在我的驾驶舱 UI 里加了一个「回复」（Replies）小组件，它会显示各个代理在工作时发来的、我可能错过了的重要信息。
+所有这些速度提升，都始于 10 天前我的一个小发现，它带来了代理外壳（agent-harness）形态上的一次突破，我把它叫作「决策机器」（Decision Machine）或「是 / 否机器」——因为我要是不这么叫，我他妈也不知道还能叫它什么。那个发现就是在我的驾驶舱 UI 里加了一个「回复」（Replies）小组件，它会显示各个代理在工作时发来的、我可能错过了的重要信息。
 
 突然之间，代理们的回复再也不会丢失了。这立刻改变了一切，因为我不必再到旧会话记录里到处翻找——那些我一天里向我 18 个船员座席问过的问题的答案。
 
