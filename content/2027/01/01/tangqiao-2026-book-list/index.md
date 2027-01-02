@@ -29,43 +29,43 @@ extra:
 
 2026 年有读书笔记的书一共 9 本。以下是相关简介和评分：
 
-1、 [《一地鸡毛》](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709548285&idx=1&sn=39241c32182ff481c35e1f70ee44dc2d&scene=21#wechat_redirect)
+1、[《一地鸡毛》](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709548285&idx=1&sn=39241c32182ff481c35e1f70ee44dc2d&scene=21#wechat_redirect)
 
 【7 分】。刘震云的小说集，里面有他的成名作《塔铺》。小说不长，一篇十来分钟就能读完，让我更真实地了解了那个时代的人和事。
 
-2、 [《控糖革命》](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709548302&idx=1&sn=48475cd1717b8e06829a781cdee33c2d&scene=21#wechat_redirect)
+2、[《控糖革命》](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709548302&idx=1&sn=48475cd1717b8e06829a781cdee33c2d&scene=21#wechat_redirect)
 
 【9 分】。深度改变我饮食观的一本书。比起计算卡路里，控制「血糖峰值」才是保持健康和延缓衰老的关键。
 
-3、 [《锻炼》：运动的科学原理与健康价值](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709548335&idx=1&sn=bf7cf349bacc8faad209937d1fe50155&scene=21#wechat_redirect)
+3、[《锻炼》：运动的科学原理与健康价值](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709548335&idx=1&sn=bf7cf349bacc8faad209937d1fe50155&scene=21#wechat_redirect)
 
 【9 分】。哈佛进化生物学教授写的书，讲清楚了锻炼为什么是「反人性」的，以及每周 150 分钟有氧加两次力量训练的科学依据。
 
-4、 [《图解 Skill》](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709549126&idx=1&sn=5935b0b0cff0a68c2cbb708cd3e689ed&scene=21#wechat_redirect)
+4、[《图解 Skill》](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709549126&idx=1&sn=5935b0b0cff0a68c2cbb708cd3e689ed&scene=21#wechat_redirect)
 
 【8 分】。宝玉写的一本 Skill 入门书，很薄，边读边能上手。适合正在折腾 AI Agent 的程序员和产品经理。
 
-5、 [《估值原理》](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709549193&idx=1&sn=323d4938d77aae137386a068e4753eb2&scene=21#wechat_redirect)
+5、[《估值原理》](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709549193&idx=1&sn=323d4938d77aae137386a068e4753eb2&scene=21#wechat_redirect)
 
 【8 分】。这本书讲清了估值到底是什么：估值是一种社会责任分配，也是不同参与者各玩各的游戏。
 
-6、 [《因为独特:泡泡玛特创始人王宁访谈录》](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709549209&idx=1&sn=d31880268db8f1aaa1be6ec73599e51c&scene=21#wechat_redirect)
+6、[《因为独特:泡泡玛特创始人王宁访谈录》](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709549209&idx=1&sn=d31880268db8f1aaa1be6ec73599e51c&scene=21#wechat_redirect)
 
 【8 分】。一本访谈录，讲清楚了潮玩到底是不是一个永续生意，以及泡泡玛特应该值多少钱。
 
-7、 [《抗衰大脑》](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709549214&idx=1&sn=6e8fd26fbe0fc2b066a0450c115fbc55&scene=21#wechat_redirect)
+7、[《抗衰大脑》](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709549214&idx=1&sn=6e8fd26fbe0fc2b066a0450c115fbc55&scene=21#wechat_redirect)
 
 【7 分】。作者是生物化学博士，书里给出的建议很具体：睡觉、晒太阳、少吃糖、坚持学新东西。
 
-8、 [《信号与噪声》](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709549219&idx=1&sn=b197866764165447e5985b9f151b3839&scene=21#wechat_redirect)
+8、[《信号与噪声》](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709549219&idx=1&sn=b197866764165447e5985b9f151b3839&scene=21#wechat_redirect)
 
 【7 分】。作者是 FiveThirtyEight 的创始人。面对海量信息，我们为什么总是预测失败，又怎样提高判断的准确性，书里用了选举、体育、金融的很多真实案例。书中给我印象最深的是狐狸式的思考方式。
 
-9、 [《遥远的救世主》](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709549258&idx=1&sn=5895c04e12058ce49c2296548563fa9b&scene=21#wechat_redirect)
+9、[《遥远的救世主》](https://mp.weixin.qq.com/s?__biz=MjM5NTIyNTUyMQ==&mid=2709549258&idx=1&sn=5895c04e12058ce49c2296548563fa9b&scene=21#wechat_redirect)
 
 【8 分】。小说。芮小丹和丁元英。读完最大的感触是个体对自己生命的选择权，顺便想明白了长篇小说和短剧的差别。
 
-重点推荐
+**重点推荐**
 
 重点给大家推荐《控糖革命》，对大家的健康很有帮助。
 
